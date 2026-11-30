@@ -1,5 +1,6 @@
 import React from 'react';
 import ScrollReveal from '../components/ui/ScrollReveal';
+import LanguageSelector from '../components/ui/LanguageSelector';
 import { motion } from 'framer-motion';
 import { Star, Globe, Video, Lock, Send, Paperclip, Smile, Check, CheckCheck, Menu, MoreVertical, Phone, ArrowLeft } from 'lucide-react';
 
@@ -53,46 +54,57 @@ const HeroSection = () => {
                   Get Auto Translated Messages In 90+ Languages Domestically And 500+ Languages Globally, Get It On.
                 </p>
 
-                {/* Download Buttons */}
-                <div className="flex flex-col sm:flex-row gap-4 w-full justify-center lg:justify-start">
-                  <button className="flex items-center justify-center gap-3 bg-[#13141a] text-white border border-transparent rounded-xl px-6 py-3 hover:bg-black active:scale-[0.98] transition-all duration-300 shadow-xl min-w-[200px]">
-                    <svg className="w-6 h-6 flex-shrink-0" viewBox="0 0 466 512" fill="none">
-                      <path fill="#EA4335" d="M199.9 237.8 1.4 470.17c7.22 24.57 30.16 41.81 55.8 41.81 11.16 0 20.93-2.79 29.3-8.37l244.16-139.46L199.9 237.8z" />
-                      <path fill="#FBBC04" d="m433.91 205.1-104.65-60-111.61 110.22 113.01 108.83 104.64-58.6c18.14-9.77 30.7-29.3 30.7-50.23-1.4-20.93-13.95-40.46-32.09-50.22z" />
-                      <path fill="#34A853" d="M199.42 273.45 329.27 145.1 87.9 8.37C79.53 2.79 68.36 0 57.2 0 30.7 0 6.98 18.14 1.4 41.86l198.02 231.59z" />
-                      <path fill="#4285F4" d="M1.39 41.86C0 46.04 0 51.63 0 57.2v397.64c0 5.57 0 9.76 1.4 15.34l216.27-214.86L1.39 41.86z" />
-                    </svg>
-                    <div className="text-left select-none">
-                      <p className="text-[9px] font-bold text-gray-300 uppercase tracking-wider leading-none">GET IT ON</p>
-                      <p className="text-base font-bold text-white leading-none mt-1 tracking-tight">Google Play</p>
-                    </div>
-                  </button>
-                  <button className="flex items-center justify-center gap-3 bg-[#13141a] text-white border border-transparent rounded-xl px-6 py-3 hover:bg-black active:scale-[0.98] transition-all duration-300 shadow-xl min-w-[200px]">
-                    <svg className="w-6 h-6 flex-shrink-0 text-white" viewBox="0 0 24 24" fill="currentColor">
-                      <path d="M16.364 8.58399C16.331 10.963 18.423 11.764 18.456 11.778C18.431 11.859 18.136 12.871 17.433 13.897C16.824 14.785 16.185 15.666 15.19 15.688C14.218 15.711 13.893 15.12 12.81 15.12C11.727 15.12 11.355 15.666 10.429 15.711C9.45802 15.756 8.71802 14.764 8.10002 13.875C6.83002 12.046 5.86702 8.65399 7.16302 6.40299C7.80602 5.28599 8.94802 4.56099 10.183 4.53899C11.134 4.51599 12.032 5.16999 12.636 5.16999C13.238 5.16999 14.321 4.39899 15.463 4.44499C15.939 4.46799 17.279 4.63699 18.137 5.88599C18.065 5.92999 16.386 6.90799 16.364 8.58399ZM14.931 3.01199C15.467 2.36699 15.827 1.45599 15.728 0.544983C14.945 0.575983 13.987 1.06698 13.428 1.71198C12.929 2.27698 12.505 3.20898 12.627 4.10098C13.499 4.16798 14.394 3.65599 14.931 3.01199Z" />
-                    </svg>
-                    <div className="text-left select-none">
-                      <p className="text-[9px] font-bold text-gray-300 leading-none">Download on the</p>
-                      <p className="text-base font-bold text-white leading-none mt-1 tracking-tight">App Store</p>
-                    </div>
-                  </button>
-                </div>
+                <div className="inline-flex flex-col items-center lg:items-start max-w-full">
+                  {/* Download Buttons */}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full">
+                    <button className="flex items-center justify-center gap-3 bg-[#13141a] text-white border border-transparent rounded-xl px-6 py-3 hover:bg-black active:scale-[0.98] transition-all duration-300 shadow-xl w-full">
+                      <svg className="w-6 h-6 flex-shrink-0" viewBox="0 0 466 512" fill="none">
+                        <path fill="#EA4335" d="M199.9 237.8 1.4 470.17c7.22 24.57 30.16 41.81 55.8 41.81 11.16 0 20.93-2.79 29.3-8.37l244.16-139.46L199.9 237.8z" />
+                        <path fill="#FBBC04" d="m433.91 205.1-104.65-60-111.61 110.22 113.01 108.83 104.64-58.6c18.14-9.77 30.7-29.3 30.7-50.23-1.4-20.93-13.95-40.46-32.09-50.22z" />
+                        <path fill="#34A853" d="M199.42 273.45 329.27 145.1 87.9 8.37C79.53 2.79 68.36 0 57.2 0 30.7 0 6.98 18.14 1.4 41.86l198.02 231.59z" />
+                        <path fill="#4285F4" d="M1.39 41.86C0 46.04 0 51.63 0 57.2v397.64c0 5.57 0 9.76 1.4 15.34l216.27-214.86L1.39 41.86z" />
+                      </svg>
+                      <div className="text-left select-none">
+                        <p className="text-[9px] font-bold text-gray-300 uppercase tracking-wider leading-none">GET IT ON</p>
+                        <p className="text-base font-bold text-white leading-none mt-1 tracking-tight">Google Play</p>
+                      </div>
+                    </button>
+                    <button className="flex items-center justify-center gap-3 bg-[#13141a] text-white border border-transparent rounded-xl px-6 py-3 hover:bg-black active:scale-[0.98] transition-all duration-300 shadow-xl w-full">
+                      <svg className="w-6 h-6 flex-shrink-0 text-white" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M16.364 8.58399C16.331 10.963 18.423 11.764 18.456 11.778C18.431 11.859 18.136 12.871 17.433 13.897C16.824 14.785 16.185 15.666 15.19 15.688C14.218 15.711 13.893 15.12 12.81 15.12C11.727 15.12 11.355 15.666 10.429 15.711C9.45802 15.756 8.71802 14.764 8.10002 13.875C6.83002 12.046 5.86702 8.65399 7.16302 6.40299C7.80602 5.28599 8.94802 4.56099 10.183 4.53899C11.134 4.51599 12.032 5.16999 12.636 5.16999C13.238 5.16999 14.321 4.39899 15.463 4.44499C15.939 4.46799 17.279 4.63699 18.137 5.88599C18.065 5.92999 16.386 6.90799 16.364 8.58399ZM14.931 3.01199C15.467 2.36699 15.827 1.45599 15.728 0.544983C14.945 0.575983 13.987 1.06698 13.428 1.71198C12.929 2.27698 12.505 3.20898 12.627 4.10098C13.499 4.16798 14.394 3.65599 14.931 3.01199Z" />
+                      </svg>
+                      <div className="text-left select-none">
+                        <p className="text-[9px] font-bold text-gray-300 leading-none">Download on the</p>
+                        <p className="text-base font-bold text-white leading-none mt-1 tracking-tight">App Store</p>
+                      </div>
+                    </button>
+                  </div>
 
-                {/* Pills */}
-                <div className="mt-8 flex flex-wrap justify-center lg:justify-start gap-2.5">
-                  {[
-                    'Real-Time Translation',
-                    '500+ Languages',
-                    'Secure Messaging',
-                    'Global Chat',
-                  ].map((item, index) => (
-                    <div
-                      key={index}
-                      className="px-4 py-1.5 rounded-full bg-slate-800/50 backdrop-blur-sm border border-slate-700 shadow-inner text-xs font-semibold text-slate-300"
-                    >
-                      {item}
-                    </div>
-                  ))}
+                  {/* Pills */}
+                  <div className="mt-8 flex flex-wrap justify-center lg:justify-start gap-2.5">
+                    {[
+                      'Real-Time Translation',
+                      '500+ Languages',
+                      'Secure Messaging',
+                      'Global Chat',
+                    ].map((item, index) => (
+                      <div
+                        key={index}
+                        className="px-4 py-1.5 rounded-full bg-slate-800/50 backdrop-blur-sm border border-slate-700 shadow-inner text-xs font-semibold text-slate-300"
+                      >
+                        {item}
+                      </div>
+                    ))}
+                  </div>
+
+                  {/* Make in India Logo */}
+                  <div className="mt-6 flex justify-center w-full">
+                    <img
+                      src="/make-in-india.png"
+                      alt="Make in India"
+                      className="h-20 sm:h-24 w-auto object-contain brightness-110 drop-shadow-[0_0_10px_rgba(255,255,255,0.25)]"
+                    />
+                  </div>
                 </div>
               </ScrollReveal>
             </div>
@@ -142,15 +154,18 @@ const HeroSection = () => {
             <div className="flex-1 text-center lg:text-left">
 
               <ScrollReveal direction="up" delay={0}>
-                <div className="inline-flex items-center gap-2 bg-blue-50 border border-blue-200 rounded-full px-4 py-2 mb-6">
-                  <motion.div
-                    className="w-2 h-2 rounded-full bg-blue-600"
-                    animate={{ opacity: [1, 0.3, 1], scale: [1, 1.4, 1] }}
-                    transition={{ duration: 2, repeat: Infinity }}
-                  />
-                  <span className="text-xs font-semibold text-blue-600 tracking-wide">
-                    World's most multilingual chat app
-                  </span>
+                <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3 mb-6">
+                  <div className="inline-flex items-center gap-2 bg-blue-50 border border-blue-200 rounded-full px-4 py-2">
+                    <motion.div
+                      className="w-2 h-2 rounded-full bg-blue-600"
+                      animate={{ opacity: [1, 0.3, 1], scale: [1, 1.4, 1] }}
+                      transition={{ duration: 2, repeat: Infinity }}
+                    />
+                    <span className="text-xs font-semibold text-blue-600 tracking-wide">
+                      World's most multilingual chat app
+                    </span>
+                  </div>
+                  <LanguageSelector variant="light" />
                 </div>
               </ScrollReveal>
 
@@ -316,12 +331,12 @@ const HeroSection = () => {
                       <ArrowLeft size={20} className="opacity-80 cursor-pointer" />
                       <div className="relative ml-1">
                         <div className="w-9 h-9 rounded-full bg-blue-400 flex items-center justify-center font-bold text-white border border-blue-300">
-                          P
+                          K
                         </div>
                         <div className="absolute bottom-0 right-0 w-2.5 h-2.5 bg-green-400 border-2 border-[#1A73E8] rounded-full"></div>
                       </div>
                       <div className="ml-1">
-                        <h3 className="font-bold text-sm leading-tight">Priya Sharma</h3>
+                        <h3 className="font-bold text-sm leading-tight">Kavayansh Gautam</h3>
                         <p className="text-[10px] text-blue-100 font-medium">online now</p>
                       </div>
                     </div>

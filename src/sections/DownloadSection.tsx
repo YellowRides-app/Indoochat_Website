@@ -25,8 +25,8 @@ const DownloadSection = () => {
       <div className="container mx-auto px-6 max-w-4xl relative z-10 text-center">
         <ScrollReveal direction="up" className="flex flex-col items-center">
 
-          <div className="bg-white p-4 rounded-3xl inline-block shadow-lg mb-8">
-            <img src="/logo.png" alt="Indoochat Logo" className="h-24 w-24 object-contain" />
+          <div className="inline-block mb-8">
+            <img src="/logo.png" alt="Indoochat Logo" className="h-20 w-auto object-contain" />
           </div>
 
           <h2 className="font-heading font-bold text-4xl md:text-5xl text-white mb-6">

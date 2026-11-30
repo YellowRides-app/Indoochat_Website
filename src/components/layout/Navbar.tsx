@@ -39,23 +39,8 @@ const Navbar = () => {
     >
       <div className="container mx-auto px-6 max-w-7xl flex items-center justify-between">
 
-        <Link to="/" className={`flex items-center gap-1 transition-transform duration-300 ${effectiveIsScrolled ? 'scale-95' : 'scale-100'}`}>
-          <img src="/indoochatlogo.png" alt="Indoochat Logo" className="h-18 w-auto object-contain" />
-          <span className="flex notranslate items-baseline font-bold tracking-tight">
-            <span className="text-3xl flex">
-              <span className="text-blue-600">I</span>
-              <span className={`transition-colors duration-300 text-red-500`}>n</span>
-              <span className="text-yellow-500">d</span>
-              <span className="text-blue-600">o</span>
-              <span className="text-blue-600">o</span>
-            </span>
-            <span className="text-lg flex ml-0.5">
-              <span className="text-green-500">C</span>
-              <span className="text-green-500">h</span>
-              <span className="text-blue-600">a</span>
-              <span className="text-blue-600">t</span>
-            </span>
-          </span>
+        <Link to="/" className={`flex items-center transition-transform duration-300 ${effectiveIsScrolled ? 'scale-95' : 'scale-100'}`}>
+          <img src="/logo.png" alt="Indoochat Logo" className="h-12 md:h-14 w-auto object-contain" />
         </Link>
         {/* Desktop Nav */}
         <div className="hidden md:flex items-center gap-8">
