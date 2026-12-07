@@ -64,7 +64,7 @@ const AboutPage = () => {
         <div className="container mx-auto max-w-5xl">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 divide-x divide-slate-800">
             <ScrollReveal direction="up" delay={0.1} className="text-center px-4">
-              <div className="text-4xl md:text-5xl font-black text-brand-green mb-2">600+</div>
+              <div className="text-4xl md:text-5xl font-black text-brand-green mb-2">400+</div>
               <div className="text-slate-400 font-bold text-sm uppercase tracking-wider">Languages</div>
             </ScrollReveal>
             <ScrollReveal direction="up" delay={0.2} className="text-center px-4">
@@ -141,7 +141,7 @@ const AboutPage = () => {
                 </div>
                 <h3 className="text-2xl font-bold text-slate-900 mb-4">Linguistic Inclusion</h3>
                 <p className="text-slate-600 font-medium leading-relaxed">
-                  We support over 90+ Indian dialects and 500+ world languages to ensure no voice is left unheard. We prioritize translation accuracy and cultural nuance.
+                  We support 400+ languages, including all 22 scheduled Indian languages, to ensure no voice is left unheard. We prioritize translation accuracy and cultural nuance.
                 </p>
               </div>
             </ScrollReveal>
@@ -170,7 +170,7 @@ const AboutPage = () => {
 
             <div className="text-xl text-slate-600 mx-auto font-medium leading-relaxed mb-12 max-w-3xl">
               <p>
-                Indoochat is a make in India Mobile Application with a unique idea of translation in 600+ languages domestic and international to encourage make in india app better than other international chat application Following in the footsteps of Prime Minister Narendra Modi’s Make in India initiative…
+                Indoochat is a make in India Mobile Application with a unique idea of translation in 400+ languages domestic and international to encourage make in india app better than other international chat application Following in the footsteps of Prime Minister Narendra Modi’s Make in India initiative…
               </p>
             </div>
 

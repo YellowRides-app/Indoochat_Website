@@ -43,7 +43,7 @@ const LanguagesSection = () => {
           <div className="flex-1 lg:pr-10">
             <ScrollReveal direction="left">
               <span className="inline-block mb-4 px-3 py-1 bg-gray-200 text-gray-800 text-sm font-semibold rounded-full">
-                🗣️ 590+ Languages
+                🗣️ 400+ Languages
               </span>
               <h2 className="font-heading font-bold text-[40px] md:text-[48px] leading-tight text-black mb-6">
                 Break Every <br /> Language Barrier
@@ -55,7 +55,7 @@ const LanguagesSection = () => {
               <div className="space-y-8">
                 <div>
                   <h4 className="font-bold text-lg text-black flex items-center gap-2 mb-3">
-                    <span className="text-2xl"></span> Domestic Languages (90+)
+                    <span className="text-2xl"></span> Indian Languages (all 22 scheduled)
                   </h4>
                   <p className="text-sm text-text-body leading-relaxed">
                     Hindi, Bengali, Telugu, Marathi, Tamil, Urdu, Gujarati, Kannada, Odia, Malayalam, Punjabi, Assamese, Maithili, Santali, Kashmiri, Konkani, Sindhi, Dogri, Manipuri, Bodo + 70 more dialects can check on our app.
@@ -63,7 +63,7 @@ const LanguagesSection = () => {
                 </div>
                 <div>
                   <h4 className="font-bold text-lg text-black flex items-center gap-2 mb-3">
-                    <span className="text-2xl">🌍</span> International Languages (500+)
+                    <span className="text-2xl">🌍</span> International Languages (400+ in all)
                   </h4>
                   <p className="text-sm text-text-body leading-relaxed">
                     English, Spanish, French, Arabic, Portuguese, Russian, German, Japanese, Korean, Chinese, Italian, Dutch, Turkish, Vietnamese, Thai, Polish, Ukrainian, Indonesian, Swahili + 480 more can check on our app.

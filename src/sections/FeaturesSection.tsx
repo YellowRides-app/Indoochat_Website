@@ -10,7 +10,7 @@ const FeaturesSection = () => {
       icon: <Languages size={20} />,
       iconBgColor: 'bg-brand-blue',
       title: "Instant Message Translation",
-      description: "Translate any message instantly while chatting. Supports 90+ Indian dialects and 500+ world languages.",
+      description: "Translate any message instantly while chatting. Supports 400+ languages, including all 22 Indian languages.",
       tag: "Core Feature",
       slug: "instant-translation"
     },

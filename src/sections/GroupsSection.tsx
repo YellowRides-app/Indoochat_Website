@@ -21,7 +21,7 @@ const GroupsSection = () => {
                 <span className="text-brand-green">Effortless Groups</span>
               </h2>
               <p className="text-xl text-slate-600 mb-8 leading-relaxed font-medium max-w-lg mx-auto lg:mx-0">
-                Connect with hundreds of friends, family, or colleagues instantly. With live translation in 90+ dialects, everyone stays in the loop no matter what language they speak.
+                Connect with hundreds of friends, family, or colleagues instantly. With live translation in 400+ languages, everyone stays in the loop no matter what language they speak.
               </p>
               
               <Link to="/features" className="inline-flex items-center gap-2 font-bold text-brand-green border-b-2 border-brand-green pb-1 hover:text-emerald-500 hover:border-emerald-500 transition-colors">

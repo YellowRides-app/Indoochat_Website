@@ -34,7 +34,7 @@ export const featuresData: Record<string, FeatureDetail> = {
         layout: "hero",
         backgroundColor: "#FFF9F2", // Light Beige
         title: <>Connection is <br /> a word away</>,
-        description: "Translate any message instantly while chatting. With support for over 90 Indian dialects and 500+ global languages, distance is no longer a barrier.",
+        description: "Translate any message instantly while chatting. With support for 400+ languages, including all 22 Indian languages, distance is no longer a barrier.",
         visualType: "single-phone",
         buttonText: "Download Now",
         buttonLink: "/#download"
@@ -64,7 +64,7 @@ export const featuresData: Record<string, FeatureDetail> = {
       }
     ],
     faqs: [
-      { question: "How many languages are supported?", answer: "We support over 90 Indian dialects and 500+ international languages." },
+      { question: "How many languages are supported?", answer: "We support 400+ languages, including all 22 scheduled Indian languages." },
       { question: "Does translation work offline?", answer: "Yes! You can download language packs for offline translation." },
       { question: "Is my translated data secure?", answer: "Absolutely. All translations happen entirely on-device or via encrypted channels. We do not store your chat data." }
     ]

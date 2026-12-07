@@ -50,7 +50,7 @@ const HeroSection = () => {
 
               <ScrollReveal direction="up" delay={0.2} className="mt-8">
                 <p className="max-w-xl text-slate-300 text-sm sm:text-base md:text-lg font-medium leading-relaxed mb-8">
-                  Get Auto Translated Messages In 90+ Languages Domestically And 500+ Languages Globally, Get It On.
+                  Get Auto Translated Messages In 400+ Languages, Including All 22 Indian Languages, Get It On.
                 </p>
 
                 {/* Download Buttons */}
@@ -82,7 +82,7 @@ const HeroSection = () => {
                 <div className="mt-8 flex flex-wrap justify-center lg:justify-start gap-2.5">
                   {[
                     'Real-Time Translation',
-                    '500+ Languages',
+                    '400+ Languages',
                     'Secure Messaging',
                     'Global Chat',
                   ].map((item, index) => (
@@ -228,10 +228,10 @@ const HeroSection = () => {
                 {/* Feature Pills */}
                 <div className="flex flex-wrap gap-3 justify-center lg:justify-start">
                   <div className="bg-white border border-slate-200 rounded-full px-4 py-2.5 text-sm font-medium text-slate-600 flex items-center gap-2 shadow-[0_2px_10px_-4px_rgba(0,0,0,0.05)]">
-                    <div className="w-2 h-2 rounded-full bg-blue-500"></div> 90+ Indian languages
+                    <div className="w-2 h-2 rounded-full bg-blue-500"></div> 22 Indian languages
                   </div>
                   <div className="bg-white border border-slate-200 rounded-full px-4 py-2.5 text-sm font-medium text-slate-600 flex items-center gap-2 shadow-[0_2px_10px_-4px_rgba(0,0,0,0.05)]">
-                    <div className="w-2 h-2 rounded-full bg-green-500"></div> 500+ global languages
+                    <div className="w-2 h-2 rounded-full bg-green-500"></div> 400+ languages in all
                   </div>
                   <div className="bg-white border border-slate-200 rounded-full px-4 py-2.5 text-sm font-medium text-slate-600 flex items-center gap-2 shadow-[0_2px_10px_-4px_rgba(0,0,0,0.05)]">
                     <div className="w-2 h-2 rounded-full bg-yellow-500"></div> Instant translation

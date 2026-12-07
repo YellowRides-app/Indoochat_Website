@@ -19,7 +19,7 @@ const FAQSection = () => {
     },
     {
       q: "Which languages are supported?",
-      a: <><span className="notranslate">Indoochat</span> supports 90+ Indian languages including all 22 scheduled languages plus dozens of regional dialects. We also support 500+ international languages for global coverage.</>
+      a: <><span className="notranslate">Indoochat</span> supports 400+ languages, including all 22 scheduled Indian languages and many regional languages, for both Indian and global conversations.</>
     },
     {
       q: <>Can I use <span className="notranslate">Indoochat</span> on multiple devices?</>,
@@ -31,7 +31,7 @@ const FAQSection = () => {
     },
     {
       q: <>How is <span className="notranslate">Indoochat</span> different from WhatsApp?</>,
-      a: <><span className="notranslate">Indoochat</span>'s unique differentiator is built-in multilingual translation — no other major chat app offers instant in-chat translation. We also offer 90+ Indian language support, making it the most India-focused chat platform.</>
+      a: <><span className="notranslate">Indoochat</span>'s unique differentiator is built-in multilingual translation — no other major chat app offers instant in-chat translation. We also support all 22 scheduled Indian languages, making it the most India-focused chat platform.</>
     }
   ];
 
