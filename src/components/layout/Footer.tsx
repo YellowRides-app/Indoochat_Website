@@ -15,7 +15,7 @@ const Footer = () => {
               <img src="/logo.png" alt="Indoochat Logo" className="h-14 w-auto object-contain" />
             </div>
             <p className="text-gray-400 text-sm mb-6 leading-relaxed">
-              The world's most multilingual chat app. Experience borderless conversations with powerful, real-time chat translation across 600+ languages.
+              The world's most multilingual chat app. Experience borderless conversations with powerful, real-time chat translation across 400+ languages.
             </p>
             <div className="flex gap-4">
               <a href="#" className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-300 hover:bg-brand-blue hover:text-white transition-colors">

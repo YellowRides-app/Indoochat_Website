@@ -15,7 +15,7 @@ const TranslationSection = () => {
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-[#1565c0] mb-4 tracking-tight leading-tight">
               GET TRANSLATED MESSAGES<br />
               <span>
-                In 600+ languages globally
+                In 400+ languages globally
               </span>
             </h2>
             <p className="text-base md:text-lg text-blue-800/80 max-w-2xl mx-auto font-medium">
@@ -41,7 +41,7 @@ const TranslationSection = () => {
 
               <div className="inline-flex items-center gap-2 bg-blue-50/80 text-blue-700 px-4 py-2 rounded-full font-bold text-base border border-blue-100">
                 <div className="w-2.5 h-2.5 rounded-full bg-blue-500 animate-pulse"></div>
-                Translate in 90+ Languages
+                Translate in all 22 Indian Languages
               </div>
             </div>
           </ScrollReveal>
@@ -62,7 +62,7 @@ const TranslationSection = () => {
 
               <div className="inline-flex items-center gap-2 bg-blue-50/80 text-blue-700 px-4 py-2 rounded-full font-bold text-base border border-blue-100">
                 <div className="w-2.5 h-2.5 rounded-full bg-blue-500 animate-pulse"></div>
-                Translate in 500+ Languages
+                Translate in 400+ Languages
               </div>
             </div>
           </ScrollReveal>
