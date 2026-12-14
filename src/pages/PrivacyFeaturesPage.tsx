@@ -4,7 +4,7 @@ import ScrollReveal from '../components/ui/ScrollReveal';
 import { ShieldCheck, Lock, Timer, PhoneOff, Cloud, EyeOff, Plus, Minus, ArrowRight, ShieldAlert, CheckCircle2 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
-const PrivacyPage = () => {
+const PrivacyFeaturesPage = () => {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
   const faqs = [
@@ -455,4 +455,4 @@ const PrivacyPage = () => {
   );
 };
 
-export default PrivacyPage;
+export default PrivacyFeaturesPage;

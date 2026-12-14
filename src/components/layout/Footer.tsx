@@ -69,7 +69,7 @@ const Footer = () => {
               <li><Link to="/cookie-policy" className="text-gray-400 hover:text-white transition-colors text-sm">Cookie Policy</Link></li>
               <li><Link to="/#security" className="text-gray-400 hover:text-white transition-colors text-sm">Security</Link></li>
               <li><Link to="/privacy" className="text-gray-400 hover:text-white transition-colors text-sm">GDPR</Link></li>
-              <li><Link to="/privacy" className="text-gray-400 hover:text-white transition-colors text-sm">Data Deletion</Link></li>
+              <li><Link to="/delete-account" className="text-gray-400 hover:text-white transition-colors text-sm">Data Deletion</Link></li>
             </ul>
           </div>
         </div>

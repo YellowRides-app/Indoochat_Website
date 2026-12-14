@@ -21,7 +21,9 @@ import SecurityPage from './pages/SecurityPage';
 import FAQPage from './pages/FAQPage';
 import AboutPage from './pages/AboutPage';
 import ContactPage from './pages/ContactPage';
-import PrivacyPage from './pages/PrivacyPage';
+import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
+import PrivacyFeaturesPage from './pages/PrivacyFeaturesPage';
+import DeleteAccountPage from './pages/DeleteAccountPage';
 import TermsPage from './pages/TermsPage';
 import CareersPage from './pages/CareersPage';
 import BlogPage from './pages/BlogPage';
@@ -85,7 +87,9 @@ function App() {
               <Route path="/faq" element={<FAQPage />} />
               <Route path="/about" element={<AboutPage />} />
               <Route path="/contact" element={<ContactPage />} />
-              <Route path="/privacy" element={<PrivacyPage />} />
+              <Route path="/privacy" element={<PrivacyPolicyPage />} />
+              <Route path="/privacy-features" element={<PrivacyFeaturesPage />} />
+              <Route path="/delete-account" element={<DeleteAccountPage />} />
               <Route path="/terms" element={<TermsPage />} />
               <Route path="/careers" element={<CareersPage />} />
               <Route path="/blog" element={<BlogPage />} />
