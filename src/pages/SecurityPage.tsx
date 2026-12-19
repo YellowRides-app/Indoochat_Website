@@ -15,7 +15,7 @@ const SecurityPage = () => {
         <div className="container mx-auto max-w-6xl">
           <ScrollReveal direction="up">
             <h1 className="text-3xl md:text-5xl font-extrabold text-white text-center mb-16 leading-tight">
-              Your messages are 100% secure and private your data is fully encrypted
+              Your chats are private and end-to-end encrypted
             </h1>
           </ScrollReveal>
           <div className="flex flex-col lg:flex-row items-center gap-16">
@@ -30,7 +30,7 @@ const SecurityPage = () => {
                   <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-green to-emerald-400">Default</span>
                 </h1>
                 <p className="text-xl text-slate-400 mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-medium">
-                  We built Indoochat with a security-first architecture. From the Signal Protocol to zero-knowledge translation servers, your data is locked down.
+                  We built Indoochat with a security-first architecture. From the Signal Protocol to translation on your phone, your chats stay yours.
                 </p>
                 <div className="flex flex-wrap justify-center lg:justify-start gap-4">
                   <button className="bg-brand-green text-slate-900 px-8 py-4 rounded-xl font-bold hover:bg-emerald-400 transition-colors shadow-lg shadow-brand-green/20">
@@ -105,17 +105,17 @@ const SecurityPage = () => {
           </div>
         </section>
 
-        {/* Feature 2: Zero Knowledge Translation */}
+        {/* Feature 2: Private translation (matches the Privacy Policy) */}
         <section className="px-6">
           <div className="container mx-auto max-w-6xl">
             <div className="flex flex-col lg:flex-row-reverse items-center gap-16 lg:gap-24">
               <div className="flex-1 text-center lg:text-left">
                 <ScrollReveal direction="right">
                   <h2 className="text-3xl md:text-4xl font-extrabold text-white mb-6">
-                    Zero-Knowledge <br /><span className="text-brand-blue">Translation</span>
+                    Private <br /><span className="text-brand-blue">Translation</span>
                   </h2>
                   <p className="text-lg text-slate-400 mb-6 leading-relaxed">
-                    How do we translate encrypted messages? Indoochat uses on-device ML models for local languages. For complex languages, messages are anonymized, stripped of identifiers, translated on volatile RAM servers, and instantly deleted.
+                    How do we translate encrypted messages? By default, on your phone, so the message never leaves it. If you turn on Smart Mode, or approve one message, its text is sent to our translation servers, and for some languages to Google Translate or Bhashini. Translations may be kept, encrypted, in a cache for up to 7 days.
                   </p>
                 </ScrollReveal>
               </div>
@@ -125,8 +125,8 @@ const SecurityPage = () => {
                     <div className="w-24 h-24 bg-brand-blue/20 text-brand-blue rounded-full flex items-center justify-center mb-6">
                       <ServerCrash size={40} />
                     </div>
-                    <h3 className="text-white font-bold text-xl mb-4">Volatile Memory</h3>
-                    <p className="text-slate-400 text-sm">No translation requests are ever written to a hard drive. Once translated, data is permanently erased.</p>
+                    <h3 className="text-white font-bold text-xl mb-4">Your Choice</h3>
+                    <p className="text-slate-400 text-sm">Private Mode is the default. Nothing goes online for translation unless you choose it.</p>
                   </div>
                 </ScrollReveal>
               </div>

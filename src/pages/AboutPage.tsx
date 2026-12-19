@@ -128,7 +128,7 @@ const AboutPage = () => {
                 </div>
                 <h3 className="text-2xl font-bold text-slate-900 mb-4">Privacy First</h3>
                 <p className="text-slate-600 font-medium leading-relaxed">
-                  Every message and call is end-to-end encrypted with the industry-standard Signal Protocol. We cannot read your messages, and we will never sell your data. Your secrets are safe.
+                  Every chat is end-to-end encrypted with the industry-standard Signal Protocol, and calls are encrypted in transit. Translation stays on your phone unless you choose Smart Mode, and we will never sell your data.
                 </p>
               </div>
             </ScrollReveal>

@@ -101,8 +101,8 @@ export const featuresData: Record<string, FeatureDetail> = {
         id: "section-3",
         layout: "left",
         backgroundColor: "#FFF9F2", // Beige
-        title: "Call easily and privately",
-        description: "All voice and video calls are protected by state-of-the-art end-to-end encryption. No one, not even Indoochat, can listen to your calls.",
+        title: "Call easily and securely",
+        description: "Make voice and video calls, one-to-one or in groups. Calls are encrypted between your phone and our call servers.",
         visualType: "double-phone",
       }
     ],

@@ -4,34 +4,36 @@ import ScrollReveal from '../components/ui/ScrollReveal';
 import { ChevronDown } from 'lucide-react';
 
 const FAQSection = () => {
+  // Keep every answer true to the app and backend (see the in-app FAQ in
+  // IndooChat/lib/l10n/app_en.arb, keys faq_* and help_*).
   const faqs = [
     {
-      q: <>Is <span className="notranslate">Indoochat</span> really free?</>,
-      a: <>Yes, <span className="notranslate">Indoochat</span> is completely free for individual users. Send unlimited messages, make unlimited voice and video calls, and share unlimited media at no cost. We are funded by business accounts, not ads.</>
+      q: <>Is <span className="notranslate">IndooChat</span> free?</>,
+      a: <>Yes. Messaging, voice and video calls, and translation on your phone are free. Online translation has a fair daily limit. We don't show ads.</>
     },
     {
-      q: "How accurate is the translation?",
-      a: <><span className="notranslate">Indoochat</span> uses a combination of Google Translate, GPT-4 for Hinglish and slang, and our own NLLB-200 model for rare Indian languages. For common languages like Hindi-English, accuracy exceeds 95%.</>
+      q: "How does translation work?",
+      a: <>You choose. In Private Mode, the default, messages are translated on your phone. In Smart Mode, new messages are translated automatically on our servers, with open models for Indian and rare languages and Google Translate for the rest.</>
     },
     {
       q: "Is my data safe and private?",
-      a: "Yes. All messages and calls are end-to-end encrypted using Signal Protocol — the same technology used by Signal messenger. Even our servers cannot read your messages. We never sell data to advertisers."
+      a: <>Chats are end-to-end encrypted with the Signal Protocol, so only you and the people you talk to can read them. Calls are encrypted between your phone and our servers. A message's text goes to our servers and Google Translate only in Smart Mode, or when you approve one message. We don't sell your data.</>
     },
     {
       q: "Which languages are supported?",
-      a: <><span className="notranslate">Indoochat</span> supports 400+ languages, including all 22 scheduled Indian languages and many regional languages, for both Indian and global conversations.</>
+      a: <>Translation works across 400+ languages, including all 22 scheduled Indian languages. The app itself is available in 50+ languages.</>
     },
     {
-      q: <>Can I use <span className="notranslate">Indoochat</span> on multiple devices?</>,
-      a: <>Yes. You can use <span className="notranslate">Indoochat</span> on up to 4 linked devices simultaneously — your phone, tablet, web browser, and desktop. All messages sync instantly.</>
+      q: <>Can I use <span className="notranslate">IndooChat</span> on more than one device?</>,
+      a: <>One phone per account: signing in on a new phone signs out the old one. On a computer, open <a href="https://web.indoochat.com" className="text-brand-blue underline">web.indoochat.com</a> and scan its QR code from the app to link <span className="notranslate">IndooWeb</span>.</>
     },
     {
       q: "Does it work without internet?",
-      a: "Core translation for major Indian languages works offline. Messaging requires internet, but messages are queued and delivered automatically when you reconnect."
+      a: "Sending and receiving messages needs internet. In Private Mode, translation runs on your phone and works offline once your phone has downloaded the language. Some languages need the internet."
     },
     {
-      q: <>How is <span className="notranslate">Indoochat</span> different from WhatsApp?</>,
-      a: <><span className="notranslate">Indoochat</span>'s unique differentiator is built-in multilingual translation — no other major chat app offers instant in-chat translation. We also support all 22 scheduled Indian languages, making it the most India-focused chat platform.</>
+      q: <>How is <span className="notranslate">IndooChat</span> different from other chat apps?</>,
+      a: <>Translation is built into every chat: each person writes in their own language and reads in theirs, across 400+ languages. And you decide whether translation stays on your phone.</>
     }
   ];
 

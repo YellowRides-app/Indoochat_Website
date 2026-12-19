@@ -94,7 +94,8 @@ const PrivacyPolicyPage = () => {
           </Section>
 
           <Section id="security" title="6. Security">
-            <p>Chats and calls use end-to-end encryption, and all traffic to our servers uses TLS. No system is perfectly
+            <p>Chats use end-to-end encryption. Calls are encrypted in transit between your device and our call servers, but
+              are not end-to-end encrypted. All traffic to our servers uses TLS. No system is perfectly
               secure, but we work to protect your information and limit who on our team can access it.</p>
           </Section>
 
