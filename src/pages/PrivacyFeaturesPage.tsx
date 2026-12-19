@@ -10,7 +10,7 @@ const PrivacyFeaturesPage = () => {
   const faqs = [
     {
       question: "Can Indoochat read my personal messages?",
-      answer: "No. All your personal messages and calls are secured with default end-to-end encryption. Only you and the person you're communicating with can read or listen to them, and nobody in between, not even Indoochat."
+      answer: "Not your chats. Personal messages are end-to-end encrypted by default, so only you and the person you're talking to can read them. If you turn on Smart Mode, message text is sent to our servers and Google Translate to be translated. Calls are encrypted between your phone and our call servers, but not end-to-end."
     },
     {
       question: "Are my chat backups secure?",
@@ -50,7 +50,7 @@ const PrivacyFeaturesPage = () => {
                   <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-blue to-cyan-500">privately</span>
                 </h1>
                 <p className="text-xl text-slate-600 mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-medium">
-                  Your privacy is our priority. With default end-to-end encryption, your personal messages and calls are secured. No one outside of your chats can read or listen to them.
+                  Your privacy is our priority. Personal messages are end-to-end encrypted by default, so no one outside your chats can read them. Calls are encrypted on the way to our call servers.
                 </p>
                 <div className="flex flex-wrap justify-center lg:justify-start gap-4">
                   <button className="bg-brand-blue text-white px-8 py-4 rounded-xl font-bold hover:bg-blue-700 transition-colors shadow-lg shadow-blue-500/30">
@@ -93,7 +93,7 @@ const PrivacyFeaturesPage = () => {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-slate-800">
               <div className="pt-8 md:pt-0 md:px-6">
                 <h4 className="text-white font-bold text-lg mb-2">Default encryption</h4>
-                <p className="text-slate-400 text-sm leading-relaxed">Personal messages and calls are always end-to-end encrypted by default.</p>
+                <p className="text-slate-400 text-sm leading-relaxed">Personal messages are always end-to-end encrypted. Calls are encrypted in transit.</p>
               </div>
               <div className="pt-8 md:pt-0 md:px-6">
                 <h4 className="text-white font-bold text-lg mb-2">Total control</h4>

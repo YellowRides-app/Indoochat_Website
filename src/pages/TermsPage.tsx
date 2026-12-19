@@ -151,10 +151,10 @@ const TermsPage = () => {
           </div>
           <h2 className="text-3xl font-bold text-slate-900 mb-4">Questions about our Terms?</h2>
           <p className="text-slate-600 mb-8 max-w-md mx-auto">
-            If you have any questions or concerns regarding these terms, please don't hesitate to reach out to our legal team.
+            If you have any questions or concerns regarding these terms, please write to us at Indoochat@gmail.com.
           </p>
-          <a href="mailto:legal@Indoochat.com" className="inline-flex items-center gap-2 bg-slate-900 text-white px-8 py-3 rounded-full font-bold hover:bg-brand-blue transition-colors">
-            Contact Legal Team
+          <a href="mailto:Indoochat@gmail.com" className="inline-flex items-center gap-2 bg-slate-900 text-white px-8 py-3 rounded-full font-bold hover:bg-brand-blue transition-colors">
+            Email us
           </a>
         </ScrollReveal>
       </section>
