@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
@@ -15,23 +15,23 @@ import GroupsSection from './sections/GroupsSection';
 import BusinessSection from './sections/BusinessSection';
 
 // Page Imports
-import FeaturesPage from './pages/FeaturesPage';
-import FeatureDetailPage from './pages/FeatureDetailPage';
-import SecurityPage from './pages/SecurityPage';
-import FAQPage from './pages/FAQPage';
-import AboutPage from './pages/AboutPage';
-import ContactPage from './pages/ContactPage';
-import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
-import PrivacyFeaturesPage from './pages/PrivacyFeaturesPage';
-import DeleteAccountPage from './pages/DeleteAccountPage';
-import TermsPage from './pages/TermsPage';
-import CareersPage from './pages/CareersPage';
-import BlogPage from './pages/BlogPage';
-import RoadmapPage from './pages/RoadmapPage';
-import WhatsNewPage from './pages/WhatsNewPage';
-import PartnersPage from './pages/PartnersPage';
-import PressPage from './pages/PressPage';
-import CookiePolicyPage from './pages/CookiePolicyPage';
+const FeaturesPage = lazy(() => import('./pages/FeaturesPage'));
+const FeatureDetailPage = lazy(() => import('./pages/FeatureDetailPage'));
+const SecurityPage = lazy(() => import('./pages/SecurityPage'));
+const FAQPage = lazy(() => import('./pages/FAQPage'));
+const AboutPage = lazy(() => import('./pages/AboutPage'));
+const ContactPage = lazy(() => import('./pages/ContactPage'));
+const PrivacyPolicyPage = lazy(() => import('./pages/PrivacyPolicyPage'));
+const PrivacyFeaturesPage = lazy(() => import('./pages/PrivacyFeaturesPage'));
+const DeleteAccountPage = lazy(() => import('./pages/DeleteAccountPage'));
+const TermsPage = lazy(() => import('./pages/TermsPage'));
+const CareersPage = lazy(() => import('./pages/CareersPage'));
+const BlogPage = lazy(() => import('./pages/BlogPage'));
+const RoadmapPage = lazy(() => import('./pages/RoadmapPage'));
+const WhatsNewPage = lazy(() => import('./pages/WhatsNewPage'));
+const PartnersPage = lazy(() => import('./pages/PartnersPage'));
+const PressPage = lazy(() => import('./pages/PressPage'));
+const CookiePolicyPage = lazy(() => import('./pages/CookiePolicyPage'));
 
 // Scroll Helper
 function ScrollToTop() {
@@ -79,6 +79,7 @@ function App() {
         <div>
           <Navbar />
           <main>
+            <Suspense fallback={<div className="min-h-[60vh]" />}>
             <Routes>
               <Route path="/" element={<HomePage />} />
               <Route path="/features" element={<FeaturesPage />} />
@@ -99,6 +100,7 @@ function App() {
               <Route path="/press" element={<PressPage />} />
               <Route path="/cookie-policy" element={<CookiePolicyPage />} />
             </Routes>
+            </Suspense>
           </main>
         </div>
         <Footer />

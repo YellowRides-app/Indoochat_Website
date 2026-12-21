@@ -12,7 +12,7 @@ const Footer = () => {
           {/* Column 1 - Brand */}
           <div>
             <div className="inline-block mb-4">
-              <img src="/logo.png" alt="Indoochat Logo" className="h-14 w-auto object-contain" />
+              <img loading="lazy" decoding="async" src="/logo.webp" alt="Indoochat Logo" className="h-14 w-auto object-contain" />
             </div>
             <p className="text-gray-400 text-sm mb-6 leading-relaxed">
               The world's most multilingual chat app. Experience borderless conversations with powerful, real-time chat translation across 400+ languages.

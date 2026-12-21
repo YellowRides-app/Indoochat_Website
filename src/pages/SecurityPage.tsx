@@ -275,7 +275,7 @@ const SecurityPage = () => {
                   <div className="w-72 h-[450px] bg-slate-800 rounded-[2.5rem] shadow-xl border border-slate-700 overflow-hidden relative transform rotate-y-[10deg] flex flex-col items-center justify-center p-6">
                     <div className="bg-white w-full rounded-3xl p-6 text-center">
                       <div className="w-16 h-16 rounded-full bg-slate-200 mx-auto mb-4 overflow-hidden">
-                        <img src="https://i.pravatar.cc/150?img=47" alt="User" />
+                        <img loading="lazy" decoding="async" src="https://i.pravatar.cc/150?img=47" alt="User" />
                       </div>
                       <h4 className="font-bold text-slate-900">+1 (889) 555 0094</h4>
                       <p className="text-xs text-slate-500 mb-6 mt-1">Not a contact • No common groups</p>

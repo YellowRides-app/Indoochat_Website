@@ -101,7 +101,7 @@ const VideoCallsAnimatedSection = () => {
                 
                 {/* Video Feed Background */}
                 <img 
-                  src="/video_call_family.png" 
+                  loading="lazy" decoding="async" src="/video_call_family.webp" 
                   alt="Family Video Call" 
                   className="absolute inset-0 w-full h-full object-cover"
                 />
@@ -161,7 +161,7 @@ const VideoCallsAnimatedSection = () => {
                     <div className="flex gap-3 px-1">
                       {/* Left PIP (Man) */}
                       <div className="relative flex-1 aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl border-2 border-slate-800/20">
-                        <img src="/video_call_man.png" className="absolute inset-0 w-full h-full object-cover" />
+                        <img loading="lazy" decoding="async" src="/video_call_man.webp" className="absolute inset-0 w-full h-full object-cover" />
                         
                         {/* Translation Bubble for Man */}
                         <motion.div 
@@ -181,7 +181,7 @@ const VideoCallsAnimatedSection = () => {
 
                       {/* Right PIP (Woman) */}
                       <div className="relative flex-1 aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl border-2 border-slate-800/20">
-                        <img src="/video_call_woman.png" className="absolute inset-0 w-full h-full object-cover" />
+                        <img loading="lazy" decoding="async" src="/video_call_woman.webp" className="absolute inset-0 w-full h-full object-cover" />
                         
                         {/* Translation Bubble for Woman */}
                         <motion.div 

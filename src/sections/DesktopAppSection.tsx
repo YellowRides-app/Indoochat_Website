@@ -58,7 +58,7 @@ const DesktopAppSection = () => {
                   <div className="h-16 bg-white border-b border-slate-200 flex items-center justify-between px-4">
                     <div className="flex items-center gap-3">
                       <div className="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center overflow-hidden">
-                        <img src="https://i.pravatar.cc/150?img=47" alt="Avatar" className="w-full h-full object-cover opacity-80" />
+                        <img loading="lazy" decoding="async" src="https://i.pravatar.cc/150?img=47" alt="Avatar" className="w-full h-full object-cover opacity-80" />
                       </div>
                       <div>
                         <div className="h-3 w-24 bg-slate-300 rounded mb-1"></div>
@@ -108,7 +108,7 @@ const DesktopAppSection = () => {
               <div className="absolute -right-8 top-12 w-56 h-80 bg-slate-900 rounded-2xl shadow-2xl border border-slate-700 flex flex-col overflow-hidden transform rotate-6 hover:rotate-0 transition-transform duration-500 z-20">
                 <div className="flex-1 bg-slate-800 relative">
                   {/* Video placeholder */}
-                  <img src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Video Call" className="w-full h-full object-cover opacity-80" />
+                  <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Video Call" className="w-full h-full object-cover opacity-80" />
                   <div className="absolute top-3 left-3 flex items-center gap-2 bg-black/50 backdrop-blur-md px-2 py-1 rounded-md">
                     <div className="w-2 h-2 bg-red-500 rounded-full animate-pulse"></div>
                     <span className="text-[10px] text-white font-bold">12:04</span>

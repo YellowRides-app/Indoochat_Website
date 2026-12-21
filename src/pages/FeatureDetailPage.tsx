@@ -206,7 +206,7 @@ const MiniMockup = ({ slug }: { slug: string }) => {
     return (
       <div className="w-full h-full bg-slate-900 flex flex-col items-center justify-center p-4 relative overflow-hidden group-hover:scale-105 transition-transform duration-700">
          <div className="w-16 h-16 rounded-full bg-slate-700 border-2 border-slate-600 mb-4 z-10 flex items-center justify-center overflow-hidden">
-           <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=150&q=80" className="w-full h-full object-cover opacity-60" alt="avatar" />
+           <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=150&q=80" className="w-full h-full object-cover opacity-60" alt="avatar" />
          </div>
          <div className="flex gap-4 z-10">
            <div className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center">
@@ -224,7 +224,7 @@ const MiniMockup = ({ slug }: { slug: string }) => {
       <div className="w-full h-full bg-slate-50 flex flex-col p-4 gap-3 relative group-hover:scale-105 transition-transform duration-700">
         <div className="bg-white p-2 rounded-2xl rounded-bl-none shadow-sm w-3/4 self-start border border-slate-100">
            <div className="w-full h-20 bg-brand-blue/10 rounded-lg mb-2 flex items-center justify-center overflow-hidden">
-             <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=300&q=80" className="w-full h-full object-cover" alt="img" />
+             <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=300&q=80" className="w-full h-full object-cover" alt="img" />
            </div>
            <div className="h-1.5 w-16 bg-slate-200 rounded"></div>
         </div>

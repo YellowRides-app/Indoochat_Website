@@ -39,7 +39,7 @@ const HeroSection = () => {
                       </span>
                     </span>
                     <img
-                      src="/indoochatlogo.png"
+                      src="/indoochatlogo.webp"
                       alt="Indoochat Logo"
                       className="h-8 sm:h-10 w-auto object-contain mx-1 drop-shadow-md"
                     />
@@ -101,7 +101,7 @@ const HeroSection = () => {
                   {/* Make in India Logo */}
                   <div className="mt-6 flex justify-center w-full">
                     <img
-                      src="/make-in-india.png"
+                      src="/make-in-india.webp"
                       alt="Make in India"
                       className="h-20 sm:h-24 w-auto object-contain brightness-110 drop-shadow-[0_0_10px_rgba(255,255,255,0.25)]"
                     />
@@ -115,7 +115,9 @@ const HeroSection = () => {
               <ScrollReveal direction="left" delay={0.15}>
                 <div className="relative w-full aspect-[4/3] sm:aspect-[3/2] lg:aspect-[4/3] rounded-[2rem] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.5)] border-[8px] border-slate-800/80 bg-slate-800 transform rotate-[-1deg] hover:rotate-0 transition-transform duration-500">
                   <img
-                    src="/bg.png"
+                    src="/bg.webp"
+                    width={1200}
+                    height={800}
                     alt="Multilingual Friends Chatting"
                     className="w-full h-full object-cover"
                   />
