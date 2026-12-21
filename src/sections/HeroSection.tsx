@@ -227,7 +227,7 @@ const HeroSection = () => {
 
                 {/* Avatars and Rating */}
                 <div className="flex flex-col sm:flex-row items-center sm:items-start gap-4 mb-10 justify-center lg:justify-start">
-                  <div className="flex -space-x-3">
+                  <div className="flex -space-x-3 isolate">
                     <div className="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold border-2 border-white text-sm relative z-50">R</div>
                     <div className="w-10 h-10 rounded-full bg-green-500 text-white flex items-center justify-center font-bold border-2 border-white text-sm relative z-40">P</div>
                     <div className="w-10 h-10 rounded-full bg-yellow-500 text-white flex items-center justify-center font-bold border-2 border-white text-sm relative z-30">A</div>
