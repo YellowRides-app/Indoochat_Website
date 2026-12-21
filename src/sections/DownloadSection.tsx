@@ -1,5 +1,6 @@
 import React from 'react';
 import ScrollReveal from '../components/ui/ScrollReveal';
+import { PLAY_STORE_URL } from '../data/storeLinks';
 
 const DownloadSection = () => {
   return (
@@ -39,7 +40,7 @@ const DownloadSection = () => {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center w-full max-w-md mx-auto mb-8">
             {/* <a 
-              href="https://play.google.com/store/apps/details?id=com.whatsapp"
+              href="https://play.google.com/store/apps/details?id=com.jaishreeraminternationalpvtltd.indoochat.indoochat"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-3 bg-white text-brand-blue px-6 py-4 rounded-xl shadow-lg hover:scale-105 active:scale-95 transition-transform w-full"
@@ -53,7 +54,7 @@ const DownloadSection = () => {
               </div>
             </a> */}
 
-            <button className="flex items-center justify-center gap-3 bg-[#13141a] text-white border border-transparent rounded-xl px-6 py-3 hover:bg-black active:scale-[0.98] transition-all duration-300 shadow-xl min-w-[200px]">
+            <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-3 bg-[#13141a] text-white border border-transparent rounded-xl px-6 py-3 hover:bg-black active:scale-[0.98] transition-all duration-300 shadow-xl min-w-[200px]">
               <svg className="w-6 h-6 flex-shrink-0" viewBox="0 0 466 512" fill="none">
                 <path fill="#EA4335" d="M199.9 237.8 1.4 470.17c7.22 24.57 30.16 41.81 55.8 41.81 11.16 0 20.93-2.79 29.3-8.37l244.16-139.46L199.9 237.8z" />
                 <path fill="#FBBC04" d="m433.91 205.1-104.65-60-111.61 110.22 113.01 108.83 104.64-58.6c18.14-9.77 30.7-29.3 30.7-50.23-1.4-20.93-13.95-40.46-32.09-50.22z" />
@@ -64,7 +65,7 @@ const DownloadSection = () => {
                 <p className="text-[9px] font-bold text-gray-300 uppercase tracking-wider leading-none">GET IT ON</p>
                 <p className="text-base font-bold text-white leading-none mt-1 tracking-tight">Google Play</p>
               </div>
-            </button>
+            </a>
 
             <button className="flex items-center justify-center gap-3 bg-[#13141a] text-white border border-transparent rounded-xl px-6 py-3 hover:bg-black active:scale-[0.98] transition-all duration-300 shadow-xl min-w-[200px]">
               <svg className="w-6 h-6 flex-shrink-0 text-white" viewBox="0 0 24 24" fill="currentColor">
