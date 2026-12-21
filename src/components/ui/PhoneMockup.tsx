@@ -1,5 +1,6 @@
 import React from 'react';
 import { Mic, Smile, Send } from 'lucide-react';
+import PhoneFrame from './PhoneFrame';
 
 interface PhoneMockupProps {
   children?: React.ReactNode;
@@ -8,20 +9,12 @@ interface PhoneMockupProps {
 
 const PhoneMockup: React.FC<PhoneMockupProps> = ({ children, className = '' }) => {
   return (
-    <div className={`relative w-[280px] h-[560px] bg-dark-bg rounded-[44px] border-[8px] border-[#1a1a2a] shadow-2xl overflow-hidden shrink-0 ${className}`}>
-      {/* Notch */}
-      <div className="absolute top-0 inset-x-0 h-6 flex justify-center z-20">
-        <div className="w-32 h-6 bg-[#1a1a2a] rounded-b-2xl flex items-center justify-center">
-          <div className="w-16 h-1.5 bg-gray-800 rounded-full"></div>
-          <div className="w-2 h-2 ml-2 bg-blue-900 rounded-full border border-blue-400 opacity-50"></div>
-        </div>
-      </div>
-
+    <PhoneFrame className={className} screenClassName="bg-white" statusBar="dark">
       {/* Screen Content */}
-      <div className="absolute inset-0 bg-white pt-8 pb-1 flex flex-col h-full w-full">
+      <div className="flex-1 min-h-0 bg-white pb-1 flex flex-col w-full">
         {children || <DefaultChatInterface />}
       </div>
-    </div>
+    </PhoneFrame>
   );
 };
 

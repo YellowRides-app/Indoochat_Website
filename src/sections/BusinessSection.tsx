@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import ScrollReveal from '../components/ui/ScrollReveal';
 import { ArrowUpRight, Search, ShoppingCart, MoreVertical, MapPin, Plus } from 'lucide-react';
+import PhoneFrame from '../components/ui/PhoneFrame';
 
 const BusinessSection = () => {
   return (
@@ -41,19 +42,12 @@ const BusinessSection = () => {
 
           {/* Right: CSS Mobile Mockup */}
           <div className="flex-1 w-full relative perspective-1000 flex justify-center lg:justify-end mt-20 lg:mt-0">
-            <ScrollReveal direction="left" className="relative z-10 w-full max-w-[320px]">
+            <ScrollReveal direction="left" width="fit-content" className="relative z-10">
 
               {/* Phone Frame */}
-              <div className="bg-white rounded-[3rem] shadow-[0_30px_60px_rgba(0,0,0,0.1)] border-[8px] border-slate-100 h-[650px] flex flex-col overflow-hidden relative">
+              <PhoneFrame screenClassName="bg-white" statusBar="light" statusBarClassName="bg-[#0F9D58]" time="12:00">
 
-                {/* Status Bar */}
-                <div className="h-12 bg-[#0F9D58] flex items-center justify-between px-6 text-[10px] font-bold text-white z-20 relative">
-                  <span>12:00</span>
-                  <div className="flex gap-1.5 items-center">
-                    <div className="w-4 h-3 bg-white rounded-sm"></div>
-                    <div className="w-3 h-3 rounded-full bg-white"></div>
-                  </div>
-                </div>
+                
 
                 {/* Header */}
                 <div className="bg-[#0F9D58] px-4 pb-4 flex items-center justify-between text-white z-20 relative">
@@ -137,7 +131,7 @@ const BusinessSection = () => {
                       {/* Product 2 */}
                       <div className="flex items-center gap-3 bg-white">
                         <div className="w-16 h-16 rounded-lg bg-slate-50 border border-slate-100 flex items-center justify-center overflow-hidden p-2">
-                          <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1626808642875-0aa545481fd5?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Maggi" className="w-full h-full object-contain mix-blend-multiply" />
+                          <span className="text-3xl" role="img" aria-label="Noodles">🍜</span>
                         </div>
                         <div className="flex-1">
                           <h5 className="font-bold text-sm text-slate-800">Maggi 2-Min Noodles</h5>
@@ -154,7 +148,7 @@ const BusinessSection = () => {
                   </div>
 
                 </div>
-              </div>
+              </PhoneFrame>
             </ScrollReveal>
           </div>
 

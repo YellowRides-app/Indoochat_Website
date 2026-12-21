@@ -1,6 +1,8 @@
 import React from 'react';
 import ScrollReveal from '../components/ui/ScrollReveal';
 import { FileText, Camera, Image, Music, MapPin, User } from 'lucide-react';
+import PhoneFrame from '../components/ui/PhoneFrame';
+import ChatScreen, { CHAT_BAR, Incoming, Outgoing, Translated } from '../components/ui/ChatScreen';
 
 const MessagingSection = () => {
   return (
@@ -22,20 +24,14 @@ const MessagingSection = () => {
           </div>
           <div className="flex-1 flex justify-center perspective-1000">
             <ScrollReveal direction="right">
-              <div className="relative w-[280px] h-[560px] bg-dark-bg rounded-[44px] border-[8px] border-[#1a1a2a] shadow-2xl overflow-hidden shrink-0">
-                <div className="absolute top-0 inset-x-0 h-6 flex justify-center z-20">
-                  <div className="w-32 h-6 bg-[#1a1a2a] rounded-b-2xl"></div>
-                </div>
-                <div className="absolute inset-0 bg-white pt-10 pb-4 px-4 flex flex-col justify-center bg-[#E5DDD5]" style={{ backgroundImage: 'url("https://transparenttextures.com/patterns/cubes.png")' }}>
-                  <div className="bg-white rounded-lg rounded-tl-none p-3 shadow-sm mb-2 max-w-[85%] relative">
-                    <p className="text-[15px] text-gray-800">Namaste! Kya haal hai?</p>
-                  </div>
-                  <div className="bg-blue-50 border border-blue-200 rounded-lg p-2.5 shadow-sm max-w-[85%] animate-pulse">
-                    <span className="text-[11px] font-bold text-brand-blue uppercase mb-1 block">Translated from Hindi</span>
-                    <p className="text-[15px] text-gray-900 font-medium">Hello! How are you?</p>
-                  </div>
-                </div>
-              </div>
+              <PhoneFrame statusBar="light" statusBarClassName={CHAT_BAR}>
+                <ChatScreen title="Priya Sharma" subtitle="online" avatar="P" avatarClassName="bg-pink-400">
+                  <Outgoing time="9:40">Hi Priya! Are we still on for Sunday?</Outgoing>
+                  <Incoming time="9:41">नमस्ते! हाँ, बिल्कुल। क्या हाल है?</Incoming>
+                  <Translated from="Hindi">Hello! Yes, of course. How are you?</Translated>
+                  <Outgoing time="9:42">Doing great, see you there 👋</Outgoing>
+                </ChatScreen>
+              </PhoneFrame>
             </ScrollReveal>
           </div>
         </div>
@@ -44,35 +40,43 @@ const MessagingSection = () => {
         <div className="flex flex-col-reverse lg:flex-row items-center gap-16">
           <div className="flex-1 flex justify-center perspective-1000">
             <ScrollReveal direction="left">
-              <div className="relative w-[280px] h-[560px] bg-dark-bg rounded-[44px] border-[8px] border-[#1a1a2a] shadow-2xl overflow-hidden shrink-0">
-                <div className="absolute top-0 inset-x-0 h-6 flex justify-center z-20">
-                  <div className="w-32 h-6 bg-[#1a1a2a] rounded-b-2xl"></div>
-                </div>
-                <div className="absolute inset-0 bg-[#E5DDD5] pt-10 flex flex-col justify-end" style={{ backgroundImage: 'url("https://transparenttextures.com/patterns/cubes.png")' }}>
-                  {/* Bottom Sheet Attachment Picker Mockup */}
-                  <div className="bg-white rounded-t-3xl p-6 shadow-[0_-10px_40px_rgba(0,0,0,0.1)] h-[300px]">
-                    <div className="w-12 h-1.5 bg-gray-300 rounded-full mx-auto mb-6"></div>
-                    <div className="grid grid-cols-3 gap-y-6 gap-x-4">
-                      {/* Icons mockup */}
-                      {[
-                        { color: 'bg-[#7052FF]', name: 'Document', icon: <FileText size={20} /> },
-                        { color: 'bg-[#FF3B70]', name: 'Camera', icon: <Camera size={20} /> },
-                        { color: 'bg-[#A864FF]', name: 'Gallery', icon: <Image size={20} /> },
-                        { color: 'bg-[#FF7A00]', name: 'Audio', icon: <Music size={20} /> },
-                        { color: 'bg-[#00D154]', name: 'Location', icon: <MapPin size={20} /> },
-                        { color: 'bg-[#0084FF]', name: 'Contact', icon: <User size={20} /> }
-                      ].map((item, i) => (
-                        <div key={i} className="flex flex-col items-center">
-                          <div className={`w-14 h-14 rounded-full ${item.color} mb-2 flex items-center justify-center text-white shadow-md hover:scale-105 transition-transform cursor-pointer`}>
-                            {item.icon}
+              <PhoneFrame statusBar="light" statusBarClassName={CHAT_BAR}>
+                <ChatScreen
+                  title="Rahul Verma"
+                  subtitle="online"
+                  avatar="R"
+                  avatarClassName="bg-emerald-500"
+                  sheet={
+                    <div className="rounded-t-[28px] bg-white px-6 pb-9 pt-3 shadow-[0_-10px_40px_rgba(0,0,0,0.12)]">
+                      <div className="mx-auto mb-6 h-1.5 w-10 rounded-full bg-gray-300" />
+                      <div className="grid grid-cols-3 gap-x-4 gap-y-6">
+                        {[
+                          { color: 'bg-[#7052FF]', name: 'Document', icon: <FileText size={22} /> },
+                          { color: 'bg-[#FF3B70]', name: 'Camera', icon: <Camera size={22} /> },
+                          { color: 'bg-[#A864FF]', name: 'Gallery', icon: <Image size={22} /> },
+                          { color: 'bg-[#FF7A00]', name: 'Audio', icon: <Music size={22} /> },
+                          { color: 'bg-[#00D154]', name: 'Location', icon: <MapPin size={22} /> },
+                          { color: 'bg-[#0084FF]', name: 'Contact', icon: <User size={22} /> },
+                        ].map((item) => (
+                          <div key={item.name} className="flex flex-col items-center">
+                            <div className={`mb-2 flex h-14 w-14 items-center justify-center rounded-full text-white shadow-md ${item.color}`}>
+                              {item.icon}
+                            </div>
+                            <span className="text-[13px] font-medium text-gray-600">{item.name}</span>
                           </div>
-                          <span className="text-[12px] text-gray-600 font-medium">{item.name}</span>
-                        </div>
-                      ))}
+                        ))}
+                      </div>
                     </div>
-                  </div>
-                </div>
-              </div>
+                  }
+                >
+                  <Incoming time="9:58">Goa trip was amazing 🏖️</Incoming>
+                    <Outgoing time="9:59">Best trip ever!</Outgoing>
+                    <Incoming time="10:01">Share the beach video too</Incoming>
+                    <Outgoing time="10:01">Uploading in HD now</Outgoing>
+                    <Incoming time="10:02">Can you send the trip photos?</Incoming>
+                  <Outgoing time="10:03">Sure, one sec</Outgoing>
+                </ChatScreen>
+              </PhoneFrame>
             </ScrollReveal>
           </div>
           <div className="flex-1 lg:pl-12">
@@ -103,41 +107,15 @@ const MessagingSection = () => {
           </div>
           <div className="flex-1 flex justify-center perspective-1000">
             <ScrollReveal direction="right">
-              <div className="relative w-[280px] h-[560px] bg-dark-bg rounded-[44px] border-[8px] border-[#1a1a2a] shadow-2xl overflow-hidden shrink-0">
-                <div className="absolute top-0 inset-x-0 h-6 flex justify-center z-20">
-                  <div className="w-32 h-6 bg-[#1a1a2a] rounded-b-2xl"></div>
-                </div>
-                <div className="absolute inset-0 bg-[#E5DDD5] pt-12 p-3 flex flex-col gap-3" style={{ backgroundImage: 'url("https://transparenttextures.com/patterns/cubes.png")' }}>
-                  {/* Group Chat Mockup */}
-                  <div className="flex flex-col items-start w-full">
-                    <div className="bg-white rounded-lg rounded-tl-none p-2 pb-3 shadow-sm max-w-[85%] relative">
-                      <span className="text-[12px] font-bold text-orange-500 block mb-1">Amit (Hindi)</span>
-                      <p className="text-[14px] text-gray-800">मुझे लगता है कि हमें अगले सप्ताह लॉन्च करना चाहिए।</p>
-                    </div>
-                    <div className="bg-blue-50 border border-blue-100 rounded-xl rounded-tl-sm px-3 py-2 mt-1 shadow-sm max-w-[85%]">
-                      <p className="text-[12px] text-blue-600 font-medium leading-tight">
-                        Translated • I think we should launch next week.
-                      </p>
-                    </div>
-                  </div>
-
-                  <div className="flex flex-col items-start w-full mt-2">
-                    <div className="bg-white rounded-lg rounded-tl-none p-2 pb-3 shadow-sm max-w-[85%] relative">
-                      <span className="text-[12px] font-bold text-purple-500 block mb-1">Karthik (Tamil)</span>
-                      <p className="text-[14px] text-gray-800 leading-snug">ஆம், மார்க்கெட்டிங் பொருட்கள் தயாராக உள்ளன.</p>
-                    </div>
-                    <div className="bg-blue-50 border border-blue-100 rounded-xl rounded-tl-sm px-3 py-2 mt-1 shadow-sm max-w-[85%]">
-                      <p className="text-[12px] text-blue-600 font-medium leading-tight">
-                        Translated • Yes, the marketing materials are ready.
-                      </p>
-                    </div>
-                  </div>
-
-                  <div className="bg-[#DCF8C6] rounded-lg rounded-tr-none p-2.5 shadow-sm max-w-[85%] self-end mt-3">
-                    <p className="text-[14px] text-gray-800">Great! Let's schedule a meeting tomorrow.</p>
-                  </div>
-                </div>
-              </div>
+              <PhoneFrame statusBar="light" statusBarClassName={CHAT_BAR}>
+                <ChatScreen title="Launch Team" subtitle="Amit, Karthik, You" avatar="LT" avatarClassName="bg-amber-500 text-[14px]">
+                  <Incoming sender="Amit · Hindi" time="11:20">मुझे लगता है कि हमें अगले सप्ताह लॉन्च करना चाहिए।</Incoming>
+                  <Translated>I think we should launch next week.</Translated>
+                  <Incoming sender="Karthik · Tamil" senderClassName="text-purple-500" time="11:21">ஆம், மார்க்கெட்டிங் பொருட்கள் தயாராக உள்ளன.</Incoming>
+                  <Translated>Yes, the marketing materials are ready.</Translated>
+                  <Outgoing time="11:22">Great! Let's meet tomorrow.</Outgoing>
+                </ChatScreen>
+              </PhoneFrame>
             </ScrollReveal>
           </div>
         </div>
