@@ -79,7 +79,7 @@ const DownloadSection = () => {
           </div>
 
           <a
-            href="https://web.whatsapp.com"
+            href="https://web.indoochat.com"
             target="_blank"
             rel="noopener noreferrer"
             className="text-white hover:text-white/80 font-medium transition-colors"
