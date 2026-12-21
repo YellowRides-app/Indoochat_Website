@@ -40,7 +40,7 @@ const Navbar = () => {
       <div className="container mx-auto px-6 max-w-7xl flex items-center justify-between">
 
         <Link to="/" className={`flex items-center transition-transform duration-300 ${effectiveIsScrolled ? 'scale-95' : 'scale-100'}`}>
-          <img src="/logo.png" alt="Indoochat Logo" className="h-12 md:h-14 w-auto object-contain" />
+          <img src="/logo.webp" alt="Indoochat Logo" className="h-12 md:h-14 w-auto object-contain" />
         </Link>
         {/* Desktop Nav */}
         <div className="hidden md:flex items-center gap-8">

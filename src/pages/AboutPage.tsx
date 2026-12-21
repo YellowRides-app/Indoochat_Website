@@ -218,7 +218,7 @@ const AboutPage = () => {
                 <div className="relative w-full aspect-[4/3] rounded-[2rem] overflow-hidden border-4 border-slate-700 shadow-2xl">
                   {/* Placeholder for Team Image */}
                   <div className="absolute inset-0 bg-gradient-to-tr from-brand-blue/40 to-brand-green/40 mix-blend-overlay"></div>
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
                     alt="Indoochat Team"
                     className="w-full h-full object-cover"

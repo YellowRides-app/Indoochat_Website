@@ -31,7 +31,7 @@ const DefaultChatInterface = () => {
       {/* Header */}
       <div className="bg-[#075E54] text-white px-4 py-3 flex items-center shadow-md z-10 shrink-0">
         <div className="w-8 h-8 rounded-full bg-gray-300 overflow-hidden mr-3">
-          <img src="https://ui-avatars.com/api/?name=Rajesh+K&background=random" alt="Avatar" className="w-full h-full object-cover" />
+          <img loading="lazy" decoding="async" src="https://ui-avatars.com/api/?name=Rajesh+K&background=random" alt="Avatar" className="w-full h-full object-cover" />
         </div>
         <div>
           <div className="font-semibold text-[15px]">Rajesh (Mumbai)</div>

@@ -73,7 +73,7 @@ const BusinessSection = () => {
 
                   {/* Store Banner */}
                   <div className="relative h-40 bg-slate-800 flex items-center justify-center overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Grocery" className="absolute inset-0 w-full h-full object-cover opacity-40" />
+                    <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1542838132-92c53300491e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Grocery" className="absolute inset-0 w-full h-full object-cover opacity-40" />
                     <div className="relative z-10 text-center text-white px-4">
                       <h3 className="font-bold text-xl mb-1 flex items-center justify-center gap-1">
                         Blinkit Grocery Shop <svg viewBox="0 0 24 24" className="w-4 h-4 fill-current"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" /></svg>
@@ -120,7 +120,7 @@ const BusinessSection = () => {
                       {/* Product 1 */}
                       <div className="flex items-center gap-3 bg-white">
                         <div className="w-16 h-16 rounded-lg bg-slate-50 border border-slate-100 flex items-center justify-center overflow-hidden p-2">
-                          <img src="https://images.unsplash.com/photo-1590004953392-5aba2e72269a?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Almonds" className="w-full h-full object-contain mix-blend-multiply" />
+                          <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1590004953392-5aba2e72269a?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Almonds" className="w-full h-full object-contain mix-blend-multiply" />
                         </div>
                         <div className="flex-1">
                           <h5 className="font-bold text-sm text-slate-800">Premium Almonds</h5>
@@ -137,7 +137,7 @@ const BusinessSection = () => {
                       {/* Product 2 */}
                       <div className="flex items-center gap-3 bg-white">
                         <div className="w-16 h-16 rounded-lg bg-slate-50 border border-slate-100 flex items-center justify-center overflow-hidden p-2">
-                          <img src="https://images.unsplash.com/photo-1626808642875-0aa545481fd5?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Maggi" className="w-full h-full object-contain mix-blend-multiply" />
+                          <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1626808642875-0aa545481fd5?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Maggi" className="w-full h-full object-contain mix-blend-multiply" />
                         </div>
                         <div className="flex-1">
                           <h5 className="font-bold text-sm text-slate-800">Maggi 2-Min Noodles</h5>

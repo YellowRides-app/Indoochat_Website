@@ -50,7 +50,7 @@ const GroupsSection = () => {
                 <div className="bg-white px-4 pb-4 border-b border-slate-100 flex items-center gap-3 z-10">
                   <ArrowRight size={20} className="text-slate-600 rotate-180" />
                   <div className="w-10 h-10 rounded-full bg-gradient-to-tr from-brand-blue/20 to-brand-green/20 flex items-center justify-center overflow-hidden flex-shrink-0">
-                    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Group" className="w-full h-full object-cover" />
+                    <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Group" className="w-full h-full object-cover" />
                   </div>
                   <div className="flex-1 overflow-hidden">
                     <h3 className="font-bold text-sm text-slate-900 truncate">Best Friends</h3>
@@ -64,7 +64,7 @@ const GroupsSection = () => {
                   
                   {/* Floating Image Message outside boundaries for 3D effect */}
                   <div className="absolute -right-16 top-4 w-60 bg-white p-2 rounded-2xl shadow-2xl transform rotate-3 hover:rotate-0 hover:scale-105 transition-all duration-300 z-30 border border-slate-100">
-                     <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Trip" className="w-full h-32 object-cover rounded-xl mb-2" />
+                     <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1511895426328-dc8714191300?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Trip" className="w-full h-32 object-cover rounded-xl mb-2" />
                      <div className="flex items-center gap-1 px-1">
                        <span className="text-[10px] bg-slate-100 px-1.5 rounded-full font-bold">❤️ 3</span>
                      </div>
