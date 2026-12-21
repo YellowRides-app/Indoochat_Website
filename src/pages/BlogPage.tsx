@@ -17,7 +17,7 @@ const BlogPage = () => {
     },
     {
       date: 'March 10, 2026',
-      title: 'Expanding Coverage: Support for 500+ International Dialects',
+      title: 'Expanding Coverage: Support for 400+ Languages',
       excerpt: 'Details on our latest AI upgrades facilitating real-time chats between small dialects across Latin America and Asia.',
       author: 'Product Management'
     }

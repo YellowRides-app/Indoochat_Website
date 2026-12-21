@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import ScrollReveal from '../components/ui/ScrollReveal';
-import { Mail, MapPin, Phone, Building } from 'lucide-react';
+import { Mail, MapPin, Building } from 'lucide-react';
+
+const CONTACT_EMAIL = 'Indoochat@gmail.com';
 
 const ContactPage = () => {
   const [formData, setFormData] = useState({
@@ -12,9 +14,21 @@ const ContactPage = () => {
   });
   const [submitted, setSubmitted] = useState(false);
 
+  // No backend form: the visitor's own mail app sends the message, so the
+  // page never claims a message arrived when it didn't.
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // In a real app, send data to backend.
+    const body = [
+      formData.message,
+      '',
+      '---',
+      `Name: ${formData.name}`,
+      `Email: ${formData.email}`,
+      `Preferred language: ${formData.language}`,
+    ].join('\n');
+    window.location.href =
+      `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(formData.subject)}` +
+      `&body=${encodeURIComponent(body)}`;
     setSubmitted(true);
   };
 
@@ -35,7 +49,7 @@ const ContactPage = () => {
           <div className="lg:col-span-5 space-y-8">
             <ScrollReveal direction="left" delay={0.1}>
               <p className="text-text-body text-lg leading-relaxed">
-                Have questions about our translation engine, enterprise accounts, or security features? Reach out to us.
+                Questions about the app, your account, translation or privacy? Write to us by email.
               </p>
             </ScrollReveal>
 
@@ -44,8 +58,7 @@ const ContactPage = () => {
                 { icon: <Building className="text-slate-600" />, label: 'Company', val: 'Jai Shree Ram International Private Limited' },
                 { icon: <MapPin className="text-brand-red" />, label: 'Headquarters', val: 'Tower B, 3rd Floor, Unitech CyberPark, Sector 39, Gurugram, Haryana - 122003' },
 
-                { icon: <Mail className="text-brand-blue" />, label: 'Email Support', val: 'Indoochat@gmail.com' },
-                { icon: <Phone className="text-brand-green" />, label: 'Call Us (Support)', val: '+91 80 4567 8910' },
+                { icon: <Mail className="text-brand-blue" />, label: 'Email Support', val: CONTACT_EMAIL },
               ].map((item, i) => (
                 <ScrollReveal key={i} direction="left" delay={0.2 + i * 0.05}>
                   <div className="flex gap-4 items-start">
@@ -68,8 +81,19 @@ const ContactPage = () => {
               <div className="bg-gray-50 border border-gray-100 rounded-3xl p-8 shadow-sm">
                 {submitted ? (
                   <div className="text-center py-12">
-                    <h3 className="font-heading font-bold text-2xl text-brand-green mb-3">Thank You!</h3>
-                    <p className="text-text-body">Your message has been successfully received. We will get back to you within 24 hours.</p>
+                    <h3 className="font-heading font-bold text-2xl text-brand-green mb-3">Almost there</h3>
+                    <p className="text-text-body">
+                      Your email app should now be open with your message. Press send there to reach us.
+                      If nothing opened, write to{' '}
+                      <a href={`mailto:${CONTACT_EMAIL}`} className="text-brand-blue font-semibold underline">{CONTACT_EMAIL}</a>.
+                    </p>
+                    <button
+                      type="button"
+                      onClick={() => setSubmitted(false)}
+                      className="mt-6 text-sm font-semibold text-text-primary underline"
+                    >
+                      Back to the form
+                    </button>
                   </div>
                 ) : (
                   <form onSubmit={handleSubmit} className="space-y-6">
@@ -139,7 +163,7 @@ const ContactPage = () => {
                       type="submit"
                       className="w-full bg-brand-blue text-white font-bold py-4 px-6 rounded-xl hover:bg-blue-700 transition-colors shadow-md hover:shadow-lg"
                     >
-                      Send Message
+                      Write email
                     </button>
                   </form>
                 )}

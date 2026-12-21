@@ -3,6 +3,7 @@ import ScrollReveal from '../components/ui/ScrollReveal';
 import LanguageSelector from '../components/ui/LanguageSelector';
 import { motion } from 'framer-motion';
 import { Star, Globe, Video, Lock, Send, Paperclip, Smile, Check, CheckCheck, Menu, MoreVertical, Phone, ArrowLeft } from 'lucide-react';
+import { PLAY_STORE_URL } from '../data/storeLinks';
 
 const HeroSection = () => {
   return (
@@ -51,13 +52,13 @@ const HeroSection = () => {
 
               <ScrollReveal direction="up" delay={0.2} className="mt-8">
                 <p className="max-w-xl text-slate-300 text-sm sm:text-base md:text-lg font-medium leading-relaxed mb-8">
-                  Get Auto Translated Messages In 90+ Languages Domestically And 500+ Languages Globally, Get It On.
+                  Get Auto Translated Messages In 400+ Languages, Including All 22 Indian Languages, Get It On.
                 </p>
 
                 <div className="inline-flex flex-col items-center lg:items-start max-w-full">
                   {/* Download Buttons */}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full">
-                    <button className="flex items-center justify-center gap-3 bg-[#13141a] text-white border border-transparent rounded-xl px-6 py-3 hover:bg-black active:scale-[0.98] transition-all duration-300 shadow-xl w-full">
+                    <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-3 bg-[#13141a] text-white border border-transparent rounded-xl px-6 py-3 hover:bg-black active:scale-[0.98] transition-all duration-300 shadow-xl w-full">
                       <svg className="w-6 h-6 flex-shrink-0" viewBox="0 0 466 512" fill="none">
                         <path fill="#EA4335" d="M199.9 237.8 1.4 470.17c7.22 24.57 30.16 41.81 55.8 41.81 11.16 0 20.93-2.79 29.3-8.37l244.16-139.46L199.9 237.8z" />
                         <path fill="#FBBC04" d="m433.91 205.1-104.65-60-111.61 110.22 113.01 108.83 104.64-58.6c18.14-9.77 30.7-29.3 30.7-50.23-1.4-20.93-13.95-40.46-32.09-50.22z" />
@@ -68,7 +69,7 @@ const HeroSection = () => {
                         <p className="text-[9px] font-bold text-gray-300 uppercase tracking-wider leading-none">GET IT ON</p>
                         <p className="text-base font-bold text-white leading-none mt-1 tracking-tight">Google Play</p>
                       </div>
-                    </button>
+                    </a>
                     <button className="flex items-center justify-center gap-3 bg-[#13141a] text-white border border-transparent rounded-xl px-6 py-3 hover:bg-black active:scale-[0.98] transition-all duration-300 shadow-xl w-full">
                       <svg className="w-6 h-6 flex-shrink-0 text-white" viewBox="0 0 24 24" fill="currentColor">
                         <path d="M16.364 8.58399C16.331 10.963 18.423 11.764 18.456 11.778C18.431 11.859 18.136 12.871 17.433 13.897C16.824 14.785 16.185 15.666 15.19 15.688C14.218 15.711 13.893 15.12 12.81 15.12C11.727 15.12 11.355 15.666 10.429 15.711C9.45802 15.756 8.71802 14.764 8.10002 13.875C6.83002 12.046 5.86702 8.65399 7.16302 6.40299C7.80602 5.28599 8.94802 4.56099 10.183 4.53899C11.134 4.51599 12.032 5.16999 12.636 5.16999C13.238 5.16999 14.321 4.39899 15.463 4.44499C15.939 4.46799 17.279 4.63699 18.137 5.88599C18.065 5.92999 16.386 6.90799 16.364 8.58399ZM14.931 3.01199C15.467 2.36699 15.827 1.45599 15.728 0.544983C14.945 0.575983 13.987 1.06698 13.428 1.71198C12.929 2.27698 12.505 3.20898 12.627 4.10098C13.499 4.16798 14.394 3.65599 14.931 3.01199Z" />
@@ -84,7 +85,7 @@ const HeroSection = () => {
                   <div className="mt-8 flex flex-wrap justify-center lg:justify-start gap-2.5">
                     {[
                       'Real-Time Translation',
-                      '500+ Languages',
+                      '400+ Languages',
                       'Secure Messaging',
                       'Global Chat',
                     ].map((item, index) => (
@@ -193,7 +194,7 @@ const HeroSection = () => {
 
                 {/* Download Buttons */}
                 <div className="flex flex-col sm:flex-row gap-4 mb-10 justify-center lg:justify-start">
-                  <button className="flex items-center justify-center gap-3 bg-[#13141a] text-white border border-transparent rounded-xl px-5 py-2.5 hover:bg-black active:scale-[0.98] transition-all duration-200 shadow-md min-w-[185px]">
+                  <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-3 bg-[#13141a] text-white border border-transparent rounded-xl px-5 py-2.5 hover:bg-black active:scale-[0.98] transition-all duration-200 shadow-md min-w-[185px]">
                     <svg className="w-6 h-6 flex-shrink-0" viewBox="0 0 466 512" fill="none">
                       {/* Red */}
                       <path fill="#EA4335" d="M199.9 237.8 1.4 470.17c7.22 24.57 30.16 41.81 55.8 41.81 11.16 0 20.93-2.79 29.3-8.37l244.16-139.46L199.9 237.8z" />
@@ -208,7 +209,7 @@ const HeroSection = () => {
                       <p className="text-[10px] font-medium text-gray-300 uppercase tracking-wider leading-none">GET IT ON</p>
                       <p className="text-lg font-semibold text-white leading-none mt-1 tracking-normal">Google Play</p>
                     </div>
-                  </button>
+                  </a>
                   <button className="flex items-center justify-center gap-3 bg-[#13141a] text-white border border-transparent rounded-xl px-5 py-2.5 hover:bg-black active:scale-[0.98] transition-all duration-200 shadow-md min-w-[185px]">
                     <svg className="w-6 h-6 flex-shrink-0 text-white" viewBox="0 0 24 24" fill="currentColor">
                       <path d="M16.364 8.58399C16.331 10.963 18.423 11.764 18.456 11.778C18.431 11.859 18.136 12.871 17.433 13.897C16.824 14.785 16.185 15.666 15.19 15.688C14.218 15.711 13.893 15.12 12.81 15.12C11.727 15.12 11.355 15.666 10.429 15.711C9.45802 15.756 8.71802 14.764 8.10002 13.875C6.83002 12.046 5.86702 8.65399 7.16302 6.40299C7.80602 5.28599 8.94802 4.56099 10.183 4.53899C11.134 4.51599 12.032 5.16999 12.636 5.16999C13.238 5.16999 14.321 4.39899 15.463 4.44499C15.939 4.46799 17.279 4.63699 18.137 5.88599C18.065 5.92999 16.386 6.90799 16.364 8.58399ZM14.931 3.01199C15.467 2.36699 15.827 1.45599 15.728 0.544983C14.945 0.575983 13.987 1.06698 13.428 1.71198C12.929 2.27698 12.505 3.20898 12.627 4.10098C13.499 4.16798 14.394 3.65599 14.931 3.01199Z" />
@@ -243,10 +244,10 @@ const HeroSection = () => {
                 {/* Feature Pills */}
                 <div className="flex flex-wrap gap-3 justify-center lg:justify-start">
                   <div className="bg-white border border-slate-200 rounded-full px-4 py-2.5 text-sm font-medium text-slate-600 flex items-center gap-2 shadow-[0_2px_10px_-4px_rgba(0,0,0,0.05)]">
-                    <div className="w-2 h-2 rounded-full bg-blue-500"></div> 90+ Indian languages
+                    <div className="w-2 h-2 rounded-full bg-blue-500"></div> 22 Indian languages
                   </div>
                   <div className="bg-white border border-slate-200 rounded-full px-4 py-2.5 text-sm font-medium text-slate-600 flex items-center gap-2 shadow-[0_2px_10px_-4px_rgba(0,0,0,0.05)]">
-                    <div className="w-2 h-2 rounded-full bg-green-500"></div> 500+ global languages
+                    <div className="w-2 h-2 rounded-full bg-green-500"></div> 400+ languages in all
                   </div>
                   <div className="bg-white border border-slate-200 rounded-full px-4 py-2.5 text-sm font-medium text-slate-600 flex items-center gap-2 shadow-[0_2px_10px_-4px_rgba(0,0,0,0.05)]">
                     <div className="w-2 h-2 rounded-full bg-yellow-500"></div> Instant translation

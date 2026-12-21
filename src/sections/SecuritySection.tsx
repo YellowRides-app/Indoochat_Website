@@ -8,7 +8,7 @@ const SecuritySection = () => {
     {
       icon: <Lock size={28} className="text-brand-blue" />,
       title: "End-to-End Encrypted",
-      body: "Every message and call uses Signal Protocol encryption. Even Indoochat cannot read your messages.",
+      body: "Every chat uses Signal Protocol end-to-end encryption. Calls are encrypted on the way to our call servers. Translation stays on your phone unless you turn on Smart Mode.",
       badge: "Signal Protocol ✓"
     },
     {
