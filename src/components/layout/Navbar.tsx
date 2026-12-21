@@ -17,7 +17,8 @@ const Navbar = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const effectiveIsScrolled = isScrolled || location.pathname !== '/';
+  // An open mobile menu is a white panel, so the bar above it turns solid white too.
+  const effectiveIsScrolled = isScrolled || mobileMenuOpen || location.pathname !== '/';
 
   const navLinks = [
     { name: 'Features', to: '/features' },
@@ -30,11 +31,11 @@ const Navbar = () => {
   return (
     <motion.nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${effectiveIsScrolled
-          ? 'bg-white/95 backdrop-blur-md shadow-sm py-3'
-          : 'bg-transparent py-5'
+          ? `${mobileMenuOpen ? 'bg-white' : 'bg-white/95 backdrop-blur-md'} shadow-sm`
+          : 'bg-transparent'
         }`}
     >
-      <div className="container mx-auto px-6 max-w-7xl flex items-center justify-between">
+      <div className={`container mx-auto px-6 max-w-7xl flex items-center justify-between transition-all duration-300 ${effectiveIsScrolled ? 'py-3' : 'py-5'}`}>
 
         <Link to="/" className={`flex items-center transition-transform duration-300 ${effectiveIsScrolled ? 'scale-95' : 'scale-100'}`}>
           <img src="/logo.webp" alt="Indoochat Logo" className="h-12 md:h-14 w-auto object-contain" />
