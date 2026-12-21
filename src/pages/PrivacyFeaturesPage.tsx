@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import ScrollReveal from '../components/ui/ScrollReveal';
 import { ShieldCheck, Lock, Timer, PhoneOff, Cloud, EyeOff, Plus, Minus, ArrowRight, ShieldAlert, CheckCircle2 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
+import PhoneFrame from '../components/ui/PhoneFrame';
 
 const PrivacyFeaturesPage = () => {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
@@ -63,7 +64,7 @@ const PrivacyFeaturesPage = () => {
             <div className="flex-1 w-full max-w-md lg:max-w-none perspective-1000">
               <ScrollReveal direction="up" delay={0.2} className="relative flex justify-center">
                 {/* Abstract Security Visual */}
-                <div className="relative w-72 h-[500px] bg-slate-900 rounded-[2.5rem] shadow-2xl border-4 border-slate-800 overflow-hidden flex flex-col items-center justify-center p-8">
+                <PhoneFrame screenClassName="bg-slate-900" contentClassName="flex flex-col items-center justify-center p-8" statusBar="light">
                   <div className="absolute top-0 inset-x-0 h-32 bg-gradient-to-b from-brand-green/20 to-transparent"></div>
                   <Lock size={64} className="text-brand-green mb-6" />
                   <h3 className="text-white text-2xl font-bold text-center mb-4">End-to-end Encrypted Messages</h3>
@@ -76,7 +77,7 @@ const PrivacyFeaturesPage = () => {
                   <div className="absolute bottom-10 px-4 py-2 bg-brand-green/10 text-brand-green rounded-full font-bold text-sm flex items-center gap-2">
                     <ShieldCheck size={16} /> Fully Secured
                   </div>
-                </div>
+                </PhoneFrame>
               </ScrollReveal>
             </div>
           </div>
@@ -130,7 +131,7 @@ const PrivacyFeaturesPage = () => {
               </div>
               <div className="flex-1 flex justify-center perspective-1000">
                 <ScrollReveal direction="right">
-                  <div className="w-72 h-[500px] bg-white rounded-[2.5rem] shadow-xl border border-slate-200 overflow-hidden relative transform rotate-y-[-10deg]">
+                  <PhoneFrame className="transform rotate-y-[-10deg]" screenClassName="bg-white" statusBar="dark">
                     <div className="h-20 bg-slate-100 border-b border-slate-200 flex items-end px-6 pb-4">
                       <span className="font-bold text-lg text-slate-800">Locked Chats</span>
                     </div>
@@ -141,7 +142,7 @@ const PrivacyFeaturesPage = () => {
                       <p className="text-slate-500 font-medium px-4">Use Face ID or Fingerprint to unlock your hidden conversations.</p>
                       <button className="mt-8 bg-brand-blue text-white px-6 py-3 rounded-full font-bold shadow-md w-full">Unlock</button>
                     </div>
-                  </div>
+                  </PhoneFrame>
                 </ScrollReveal>
               </div>
             </div>
@@ -167,7 +168,7 @@ const PrivacyFeaturesPage = () => {
               </div>
               <div className="flex-1 flex justify-center perspective-1000">
                 <ScrollReveal direction="left">
-                  <div className="w-72 h-[500px] bg-white rounded-[2.5rem] shadow-xl border border-slate-200 overflow-hidden relative transform rotate-y-[10deg]">
+                  <PhoneFrame className="transform rotate-y-[10deg]" screenClassName="bg-white" statusBar="dark">
                     <div className="h-20 bg-slate-100 border-b border-slate-200 flex items-center justify-between px-6 pt-6">
                       <span className="font-bold text-lg text-slate-800">Message Timer</span>
                       <Timer className="text-brand-green" />
@@ -190,7 +191,7 @@ const PrivacyFeaturesPage = () => {
                         <div className="w-5 h-5 rounded-full border-2 border-slate-300"></div>
                       </div>
                     </div>
-                  </div>
+                  </PhoneFrame>
                 </ScrollReveal>
               </div>
             </div>
@@ -216,7 +217,7 @@ const PrivacyFeaturesPage = () => {
               </div>
               <div className="flex-1 flex justify-center perspective-1000">
                 <ScrollReveal direction="right">
-                  <div className="w-72 h-[500px] bg-white rounded-[2.5rem] shadow-xl border border-slate-200 overflow-hidden relative transform rotate-y-[-10deg]">
+                  <PhoneFrame className="transform rotate-y-[-10deg]" screenClassName="bg-white" statusBar="dark">
                     <div className="h-20 bg-slate-100 border-b border-slate-200 flex items-end px-6 pb-4">
                       <span className="font-bold text-lg text-slate-800">Privacy Settings</span>
                     </div>
@@ -237,7 +238,7 @@ const PrivacyFeaturesPage = () => {
                         </div>
                       </div>
                     </div>
-                  </div>
+                  </PhoneFrame>
                 </ScrollReveal>
               </div>
             </div>
@@ -263,7 +264,7 @@ const PrivacyFeaturesPage = () => {
               </div>
               <div className="flex-1 flex justify-center perspective-1000">
                 <ScrollReveal direction="left">
-                  <div className="w-72 h-[500px] bg-white rounded-[2.5rem] shadow-xl border border-slate-200 overflow-hidden relative transform rotate-y-[10deg] flex flex-col items-center justify-center p-8 text-center">
+                  <PhoneFrame className="transform rotate-y-[10deg]" screenClassName="bg-white" contentClassName="flex flex-col items-center justify-center p-8 text-center" statusBar="dark">
                     <Cloud className="text-brand-green mb-6" size={64} />
                     <h3 className="font-bold text-xl text-slate-800 mb-4">Encrypted Backup</h3>
                     <p className="text-sm text-slate-500 mb-8">Your backup is end-to-end encrypted. No one, not even Google or Apple, can read it.</p>
@@ -273,7 +274,7 @@ const PrivacyFeaturesPage = () => {
                     <button className="bg-brand-green text-white font-bold px-6 py-3 rounded-xl w-full mt-3 shadow-md shadow-green-500/20">
                       Change Password
                     </button>
-                  </div>
+                  </PhoneFrame>
                 </ScrollReveal>
               </div>
             </div>
@@ -299,7 +300,7 @@ const PrivacyFeaturesPage = () => {
               </div>
               <div className="flex-1 flex justify-center perspective-1000">
                 <ScrollReveal direction="right">
-                  <div className="w-72 h-[500px] bg-white rounded-[2.5rem] shadow-xl border border-slate-200 overflow-hidden relative transform rotate-y-[-10deg]">
+                  <PhoneFrame className="transform rotate-y-[-10deg]" screenClassName="bg-white" statusBar="dark">
                     <div className="h-20 bg-slate-100 border-b border-slate-200 flex items-center px-6 pt-6 font-bold text-lg text-slate-800">
                       Last Seen
                     </div>
@@ -326,7 +327,7 @@ const PrivacyFeaturesPage = () => {
                         <span className="font-bold text-brand-blue">Same as Last Seen</span>
                       </div>
                     </div>
-                  </div>
+                  </PhoneFrame>
                 </ScrollReveal>
               </div>
             </div>
@@ -351,8 +352,8 @@ const PrivacyFeaturesPage = () => {
                 </ScrollReveal>
               </div>
               <div className="flex-1 flex justify-center perspective-1000 relative">
-                <ScrollReveal direction="left" className="relative z-10 transform translate-x-12 translate-y-8">
-                  <div className="w-64 h-[400px] bg-slate-900 rounded-[2rem] shadow-2xl border-4 border-slate-800 overflow-hidden relative flex flex-col items-center justify-center p-6 text-center">
+                <ScrollReveal direction="left" className="relative z-10 transform translate-x-4 translate-y-6 sm:translate-x-12 sm:translate-y-8">
+                  <PhoneFrame screenClassName="bg-slate-900" contentClassName="flex flex-col items-center justify-center p-6 text-center" statusBar="light">
                     <ShieldAlert size={48} className="text-red-500 mb-6" />
                     <h3 className="text-white font-bold text-xl mb-4">Block Contact</h3>
                     <p className="text-slate-400 text-sm mb-6">Are you sure you want to block this user? They will not be able to send you messages or call you.</p>
@@ -360,14 +361,14 @@ const PrivacyFeaturesPage = () => {
                       <button className="w-full bg-red-600 text-white font-bold py-3 rounded-xl">Block</button>
                       <button className="w-full bg-slate-800 text-white font-bold py-3 rounded-xl">Cancel</button>
                     </div>
-                  </div>
+                  </PhoneFrame>
                 </ScrollReveal>
-                <ScrollReveal direction="left" delay={0.2} className="absolute inset-0 flex justify-center transform -translate-x-12 -translate-y-8">
-                  <div className="w-64 h-[400px] bg-white rounded-[2rem] shadow-2xl border border-slate-200 overflow-hidden relative opacity-60 flex flex-col p-6 pt-16">
+                <ScrollReveal direction="left" delay={0.2} className="absolute inset-0 flex justify-center transform -translate-x-4 -translate-y-6 sm:-translate-x-12 sm:-translate-y-8">
+                  <PhoneFrame className="opacity-60" screenClassName="bg-white" contentClassName="flex flex-col p-6 pt-16" statusBar="dark">
                     <div className="w-full h-12 bg-slate-100 rounded-xl mb-4"></div>
                     <div className="w-full h-12 bg-slate-100 rounded-xl mb-4"></div>
                     <div className="w-3/4 h-12 bg-slate-100 rounded-xl mb-4"></div>
-                  </div>
+                  </PhoneFrame>
                 </ScrollReveal>
               </div>
             </div>

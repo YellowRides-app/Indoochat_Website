@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import ScrollReveal from '../components/ui/ScrollReveal';
+import PhoneFrame from '../components/ui/PhoneFrame';
 import { Video, Users, MonitorPlay, MessageSquare, ShieldCheck, Mic, Volume2, PhoneOff, MoreHorizontal, Lock, RefreshCcw, Wand2 } from 'lucide-react';
 
 const VideoCallsAnimatedSection = () => {
@@ -92,12 +93,13 @@ const VideoCallsAnimatedSection = () => {
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-blue-50/50 rounded-full blur-[80px] -z-10"></div>
 
             <motion.div 
-              className="relative w-[320px] sm:w-[360px] h-[720px] rounded-[48px] bg-slate-900 p-2 shadow-[0_30px_60px_-15px_rgba(0,0,0,0.3)] border-[8px] border-slate-900"
+              className="relative"
               animate={{ y: [-8, 8, -8] }}
               transition={{ repeat: Infinity, duration: 6, ease: "easeInOut" }}
             >
+              <PhoneFrame screenClassName="bg-black" statusBar="light" time="12:30">
               {/* Screen Content */}
-              <div className="relative w-full h-full rounded-[36px] overflow-hidden bg-black">
+              <div className="absolute inset-0">
                 
                 {/* Video Feed Background */}
                 <img 
@@ -107,17 +109,8 @@ const VideoCallsAnimatedSection = () => {
                 />
 
                 {/* UI Overlay */}
-                <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-transparent to-black/80 flex flex-col pt-4 pb-6 px-4">
+                <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-transparent to-black/80 flex flex-col pt-[50px] pb-8 px-4">
                   
-                  {/* Top Bar */}
-                  <div className="flex justify-between items-center text-white text-xs font-medium px-2 z-10">
-                    <span>12:30</span>
-                    <div className="flex items-center gap-1.5">
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M15.67 4H14V2h-4v2H8.33C7.6 4 7 4.6 7 5.33v15.33C7 21.4 7.6 22 8.33 22h7.33c.74 0 1.34-.6 1.34-1.33V5.33C17 4.6 16.4 4 15.67 4z"/></svg>
-                    </div>
-                  </div>
-
                   {/* Top Badges */}
                   <div className="flex justify-between items-center mt-3 z-10">
                     <div className="w-10"></div> {/* Spacer */}
@@ -220,6 +213,7 @@ const VideoCallsAnimatedSection = () => {
 
                 </div>
               </div>
+              </PhoneFrame>
             </motion.div>
           </div>
 

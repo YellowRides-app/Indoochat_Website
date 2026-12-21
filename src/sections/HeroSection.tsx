@@ -4,6 +4,8 @@ import LanguageSelector from '../components/ui/LanguageSelector';
 import { motion } from 'framer-motion';
 import { Star, Globe, Video, Lock, Send, Paperclip, Smile, Check, CheckCheck, Menu, MoreVertical, Phone, ArrowLeft } from 'lucide-react';
 import { PLAY_STORE_URL } from '../data/storeLinks';
+import PhoneFrame from '../components/ui/PhoneFrame';
+import ChatScreen, { CHAT_BAR, Incoming, Outgoing, Translated } from '../components/ui/ChatScreen';
 
 const HeroSection = () => {
   return (
@@ -262,10 +264,12 @@ const HeroSection = () => {
             </div>
 
             {/* RIGHT COLUMN: PHONE & BADGES */}
-            <div className="relative w-full max-w-[340px] mx-auto lg:mx-0 lg:ml-auto mt-12 lg:mt-0">
+            <div className="relative w-[290px] max-w-full mx-auto lg:mx-0 lg:ml-auto mt-12 lg:mt-0">
 
               {/* Floating Badges */}
-              <div className="absolute -left-12 sm:-left-32 lg:-left-48 top-20 z-20 flex flex-col gap-8 hidden sm:flex">
+              {/* Sit fully left of the phone with a gap. Narrower screens have no room beside it
+                  (the cards covered the chat), so they're hidden there; the chips cover the same points. */}
+              <div className="absolute right-full mr-10 top-20 z-20 hidden xl:flex flex-col gap-8 w-max">
                 <motion.div
                   initial={{ opacity: 1, x: 0 }}
                   transition={{ delay: 0.3 }}
@@ -314,115 +318,19 @@ const HeroSection = () => {
                 <motion.div
                   animate={{ y: [0, -8, 0] }}
                   transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-                  className="rounded-[40px] overflow-hidden shadow-2xl relative z-10 bg-white"
-                  style={{
-                    width: '100%',
-                    border: '8px solid #1a2535',
-                  }}
+                  className="relative z-10"
                 >
-                  {/* Top Notch */}
-                  <div className="flex items-center justify-center pt-2 pb-1 bg-[#1a2535]">
-                    <div className="w-16 h-1.5 rounded-full bg-[#0d1625]" />
-                  </div>
-
-                  {/* App Header */}
-                  <div className="bg-[#1A73E8] px-4 py-3 text-white flex items-center justify-between">
-                    <div className="flex items-center gap-2">
-                      <ArrowLeft size={20} className="opacity-80 cursor-pointer" />
-                      <div className="relative ml-1">
-                        <div className="w-9 h-9 rounded-full bg-blue-400 flex items-center justify-center font-bold text-white border border-blue-300">
-                          K
-                        </div>
-                        <div className="absolute bottom-0 right-0 w-2.5 h-2.5 bg-green-400 border-2 border-[#1A73E8] rounded-full"></div>
-                      </div>
-                      <div className="ml-1">
-                        <h3 className="font-bold text-sm leading-tight">Kavayansh Gautam</h3>
-                        <p className="text-[10px] text-blue-100 font-medium">online now</p>
-                      </div>
-                    </div>
-                    <div className="flex items-center gap-3 opacity-90">
-                      <Phone size={16} fill="currentColor" className="cursor-pointer" />
-                      <Video size={18} fill="currentColor" className="cursor-pointer" />
-                      <MoreVertical size={18} className="cursor-pointer" />
-                    </div>
-                  </div>
-
-                  {/* Chat Area */}
-                  <div className="bg-[#E5DDD5] px-3 py-4 flex flex-col gap-3 relative min-h-[420px] text-sm">
-                    {/* Background Pattern */}
-                    <div className="absolute inset-0 opacity-[0.03]" style={{ backgroundImage: 'radial-gradient(#000 1px, transparent 1px)', backgroundSize: '16px 16px' }}></div>
-
-                    {/* Incoming Msg */}
-                    <div className="flex flex-col items-start max-w-[85%] relative z-10">
-                      <div className="bg-white rounded-2xl rounded-tl-sm px-3 py-2 shadow-sm text-slate-800">
-                        Hello! How are you?
-                      </div>
-                      <span className="text-[9px] text-slate-500 mt-0.5 ml-1 font-medium">9:41 AM</span>
-                    </div>
-
-                    {/* Outgoing Msg */}
-                    <div className="flex flex-col items-end self-end max-w-[85%] relative z-10">
-                      <div className="bg-[#DCF8C6] rounded-2xl rounded-tr-sm px-3 py-2 shadow-sm text-slate-800">
-                        I'm great! Kya haal hai? 🙏
-                      </div>
-                      <div className="flex items-center gap-1 mt-0.5 mr-1">
-                        <span className="text-[9px] text-slate-500 font-medium">9:42 AM</span>
-                        <CheckCheck size={12} className="text-blue-500" />
-                      </div>
-                    </div>
-
-                    {/* Incoming Msg with Translation */}
-                    <div className="flex flex-col items-start max-w-[85%] relative z-10 mt-1">
-                      <div className="bg-white rounded-2xl rounded-tl-sm px-3 py-2 shadow-sm text-slate-800">
-                        मैं वी वधिया हाँ! कल्ल मिलांगे?
-                      </div>
-                      {/* Translation Box */}
-                      <div className="bg-blue-50 border border-blue-100 rounded-xl rounded-tl-sm px-3 py-2 mt-1 shadow-sm w-full">
-                        <p className="text-[12px] text-blue-600 font-medium leading-tight">
-                          Translated • I'm great too! Meet tomorrow?
-                        </p>
-                      </div>
-                      <span className="text-[9px] text-slate-500 mt-0.5 ml-1 font-medium">9:42 AM</span>
-                    </div>
-
-                    {/* Outgoing Msg */}
-                    <div className="flex flex-col items-end self-end max-w-[85%] relative z-10 mt-1">
-                      <div className="bg-[#DCF8C6] rounded-2xl rounded-tr-sm px-3 py-2 shadow-sm text-slate-800">
-                        Bilkul! 👍 Kaafi amazing hai yeh app
-                      </div>
-                      <div className="flex items-center gap-1 mt-0.5 mr-1">
-                        <span className="text-[9px] text-slate-500 font-medium">9:43 AM</span>
-                        <CheckCheck size={12} className="text-blue-500" />
-                      </div>
-                    </div>
-
-                    {/* Incoming Msg with Translation */}
-                    <div className="flex flex-col items-start max-w-[85%] relative z-10 mt-1">
-                      <div className="bg-white rounded-2xl rounded-tl-sm px-3 py-2 shadow-sm text-slate-800 leading-snug">
-                        ஆமாம்! இது மிகவும்<br />அருமை! 🌟
-                      </div>
-                      <div className="bg-blue-50 border border-blue-100 rounded-xl rounded-tl-sm px-3 py-2 mt-1 shadow-sm w-full">
-                        <p className="text-[12px] text-blue-600 font-medium leading-tight">
-                          Translated • Yes! This is amazing!
-                        </p>
-                      </div>
-                      <span className="text-[9px] text-slate-500 mt-0.5 ml-1 font-medium">9:43 AM</span>
-                    </div>
-
-                  </div>
-
-                  {/* Bottom Input Bar */}
-                  <div className="bg-[#F0F2F5] px-2 py-2 flex items-center gap-2">
-                    <Smile size={24} className="text-slate-500 cursor-pointer hover:text-slate-600" />
-                    <div className="flex-1 bg-white rounded-full px-4 py-2 flex items-center justify-between shadow-sm border border-slate-200">
-                      <span className="text-slate-400 text-sm">Type a message...</span>
-                      <Paperclip size={18} className="text-slate-400 cursor-pointer hover:text-slate-600" />
-                    </div>
-                    <div className="w-10 h-10 rounded-full bg-[#1A73E8] flex items-center justify-center text-white cursor-pointer shadow-md hover:bg-blue-700 transition flex-shrink-0">
-                      <Send size={16} className="ml-0.5" />
-                    </div>
-                  </div>
-
+                <PhoneFrame statusBar="light" statusBarClassName={CHAT_BAR}>
+                  <ChatScreen title="Kavayansh Gautam" subtitle="online" avatar="K">
+                    <Incoming time="9:41">Hello! How are you?</Incoming>
+                    <Outgoing time="9:42">I'm great! Kya haal hai? 🙏</Outgoing>
+                    <Incoming time="9:42">ਮੈਂ ਵੀ ਵਧੀਆ ਹਾਂ! ਕੱਲ੍ਹ ਮਿਲਾਂਗੇ?</Incoming>
+                    <Translated from="Punjabi">I'm great too! Meet tomorrow?</Translated>
+                    <Outgoing time="9:43">Bilkul! 👍 Kaafi amazing hai yeh app</Outgoing>
+                    <Incoming time="9:43">ஆமாம்! இது மிகவும் அருமை! 🌟</Incoming>
+                    <Translated from="Tamil">Yes! This is amazing!</Translated>
+                  </ChatScreen>
+                </PhoneFrame>
                 </motion.div>
               </ScrollReveal>
             </div>

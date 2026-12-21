@@ -25,7 +25,7 @@ const RichFeatureMockup: React.FC<RichFeatureMockupProps> = ({ slug, visualType,
 
   if (visualType === 'double-phone') {
     return (
-      <div className="relative w-full max-w-[500px] h-[550px] lg:h-[600px] flex items-center justify-center">
+      <div className="relative w-full max-w-[500px] h-[620px] lg:h-[660px] flex items-center justify-center max-sm:scale-[0.78]">
         {/* Back Phone */}
         <motion.div 
           initial={{ opacity: 1, x: -60, rotate: -8, scale: 0.9 }}
@@ -51,7 +51,7 @@ const RichFeatureMockup: React.FC<RichFeatureMockupProps> = ({ slug, visualType,
 
   if (visualType === 'laptop-phone') {
     return (
-      <div className="relative w-full max-w-[600px] h-[450px] flex items-center justify-center mt-12 lg:mt-0">
+      <div className="relative w-full max-w-[600px] h-[450px] flex items-center justify-center mt-12 lg:mt-0 max-sm:scale-[0.68]">
         {/* Laptop */}
         <motion.div 
           initial={{ opacity: 1, y: 0 }}

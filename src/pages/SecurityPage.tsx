@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import ScrollReveal from '../components/ui/ScrollReveal';
 import { Shield, Key, Database, ServerCrash, Fingerprint, Lock, ArrowRight, ShieldCheck, AlertTriangle, UserX } from 'lucide-react';
+import PhoneFrame from '../components/ui/PhoneFrame';
 
 const SecurityPage = () => {
   return (
@@ -42,7 +43,7 @@ const SecurityPage = () => {
 
             <div className="flex-1 w-full max-w-md lg:max-w-none perspective-1000">
               <ScrollReveal direction="up" delay={0.2} className="relative flex justify-center">
-                <div className="relative w-80 h-[500px] bg-slate-800 rounded-[2.5rem] shadow-2xl border-4 border-slate-700 overflow-hidden flex flex-col p-8">
+                <PhoneFrame screenClassName="bg-slate-800" contentClassName="flex flex-col p-8" statusBar="light">
                   <div className="absolute top-0 inset-x-0 h-40 bg-gradient-to-b from-brand-green/20 to-transparent"></div>
                   <div className="flex-1 flex flex-col items-center justify-center relative z-10 text-center">
                     <div className="w-24 h-24 bg-slate-900 rounded-full flex items-center justify-center border-4 border-brand-green mb-6 shadow-[0_0_30px_rgba(0,230,118,0.3)]">
@@ -56,7 +57,7 @@ const SecurityPage = () => {
                       <span className="text-brand-green font-bold flex items-center gap-2"><Lock size={16} /> Secure</span>
                     </div>
                   </div>
-                </div>
+                </PhoneFrame>
               </ScrollReveal>
             </div>
           </div>
@@ -82,7 +83,7 @@ const SecurityPage = () => {
               </div>
               <div className="flex-1 flex justify-center perspective-1000">
                 <ScrollReveal direction="right">
-                  <div className="w-72 h-[450px] bg-slate-800 rounded-[2.5rem] shadow-xl border border-slate-700 overflow-hidden relative transform rotate-y-[-10deg] p-6 flex flex-col justify-between">
+                  <PhoneFrame className="transform rotate-y-[-10deg]" screenClassName="bg-slate-800" contentClassName="p-6 flex flex-col justify-between" statusBar="light">
                     <div className="flex items-center gap-3">
                       <div className="w-10 h-10 rounded-full bg-brand-green/20 flex items-center justify-center text-brand-green">
                         <Key size={20} />
@@ -98,7 +99,7 @@ const SecurityPage = () => {
                         0x9B21C...<br />[Session Key Active]
                       </div>
                     </div>
-                  </div>
+                  </PhoneFrame>
                 </ScrollReveal>
               </div>
             </div>
@@ -121,13 +122,13 @@ const SecurityPage = () => {
               </div>
               <div className="flex-1 flex justify-center perspective-1000">
                 <ScrollReveal direction="left">
-                  <div className="w-72 h-[450px] bg-slate-800 rounded-[2.5rem] shadow-xl border border-slate-700 overflow-hidden relative transform rotate-y-[10deg] p-6 flex flex-col items-center justify-center text-center">
+                  <PhoneFrame className="transform rotate-y-[10deg]" screenClassName="bg-slate-800" contentClassName="p-6 flex flex-col items-center justify-center text-center" statusBar="light">
                     <div className="w-24 h-24 bg-brand-blue/20 text-brand-blue rounded-full flex items-center justify-center mb-6">
                       <ServerCrash size={40} />
                     </div>
                     <h3 className="text-white font-bold text-xl mb-4">Your Choice</h3>
                     <p className="text-slate-400 text-sm">Private Mode is the default. Nothing goes online for translation unless you choose it.</p>
-                  </div>
+                  </PhoneFrame>
                 </ScrollReveal>
               </div>
             </div>
@@ -150,7 +151,7 @@ const SecurityPage = () => {
               </div>
               <div className="flex-1 flex justify-center perspective-1000">
                 <ScrollReveal direction="right">
-                  <div className="w-72 h-[450px] bg-slate-800 rounded-[2.5rem] shadow-xl border border-slate-700 overflow-hidden relative transform rotate-y-[-10deg] p-6 flex flex-col items-center justify-center">
+                  <PhoneFrame className="transform rotate-y-[-10deg]" screenClassName="bg-slate-800" contentClassName="p-6 flex flex-col items-center justify-center" statusBar="light">
                     <Database size={64} className="text-slate-600 mb-6" />
                     <div className="w-full bg-slate-900 rounded-xl p-4 border border-slate-700 mb-4 flex items-center justify-between">
                       <span className="text-white font-bold">Cloud Servers</span>
@@ -160,7 +161,7 @@ const SecurityPage = () => {
                       <span className="text-brand-green font-bold">Local Device</span>
                       <span className="text-brand-green font-bold">1.2 GB</span>
                     </div>
-                  </div>
+                  </PhoneFrame>
                 </ScrollReveal>
               </div>
             </div>
@@ -183,7 +184,7 @@ const SecurityPage = () => {
               </div>
               <div className="flex-1 flex justify-center perspective-1000">
                 <ScrollReveal direction="left">
-                  <div className="w-72 h-[450px] bg-slate-800 rounded-[2.5rem] shadow-xl border border-slate-700 overflow-hidden relative transform rotate-y-[10deg] flex flex-col items-center justify-center p-8 text-center">
+                  <PhoneFrame className="transform rotate-y-[10deg]" screenClassName="bg-slate-800" contentClassName="flex flex-col items-center justify-center p-8 text-center" statusBar="light">
                     <Fingerprint className="text-emerald-400 mb-6" size={64} />
                     <h3 className="font-bold text-xl text-white mb-4">Enter PIN</h3>
                     <div className="flex gap-2 justify-center mb-8">
@@ -194,7 +195,7 @@ const SecurityPage = () => {
                     <button className="bg-slate-700 text-white font-bold px-6 py-3 rounded-xl w-full border border-slate-600">
                       Verify Identity
                     </button>
-                  </div>
+                  </PhoneFrame>
                 </ScrollReveal>
               </div>
             </div>
@@ -231,7 +232,7 @@ const SecurityPage = () => {
               </div>
               <div className="flex-1 flex justify-center perspective-1000">
                 <ScrollReveal direction="right">
-                  <div className="w-72 h-[450px] bg-slate-800 rounded-[2.5rem] shadow-xl border border-slate-700 overflow-hidden relative transform rotate-y-[-10deg] flex flex-col">
+                  <PhoneFrame className="transform rotate-y-[-10deg]" screenClassName="bg-slate-800" contentClassName="flex flex-col" statusBar="light">
                     <div className="p-6 bg-slate-900 border-b border-slate-700">
                       <h3 className="text-white font-bold text-center">Spruce Business</h3>
                     </div>
@@ -246,7 +247,7 @@ const SecurityPage = () => {
                         <button className="w-full text-slate-600 font-bold border border-slate-200 rounded-xl py-2 text-sm">Cancel</button>
                       </div>
                     </div>
-                  </div>
+                  </PhoneFrame>
                 </ScrollReveal>
               </div>
             </div>
@@ -272,7 +273,7 @@ const SecurityPage = () => {
               </div>
               <div className="flex-1 flex justify-center perspective-1000">
                 <ScrollReveal direction="left">
-                  <div className="w-72 h-[450px] bg-slate-800 rounded-[2.5rem] shadow-xl border border-slate-700 overflow-hidden relative transform rotate-y-[10deg] flex flex-col items-center justify-center p-6">
+                  <PhoneFrame className="transform rotate-y-[10deg]" screenClassName="bg-slate-800" contentClassName="flex flex-col items-center justify-center p-6" statusBar="light">
                     <div className="bg-white w-full rounded-3xl p-6 text-center">
                       <div className="w-16 h-16 rounded-full bg-slate-200 mx-auto mb-4 overflow-hidden">
                         <img loading="lazy" decoding="async" src="https://i.pravatar.cc/150?img=47" alt="User" />
@@ -289,7 +290,7 @@ const SecurityPage = () => {
                         </button>
                       </div>
                     </div>
-                  </div>
+                  </PhoneFrame>
                 </ScrollReveal>
               </div>
             </div>
@@ -315,7 +316,7 @@ const SecurityPage = () => {
               </div>
               <div className="flex-1 flex justify-center perspective-1000">
                 <ScrollReveal direction="right">
-                  <div className="w-72 h-[450px] bg-slate-800 rounded-[2.5rem] shadow-xl border border-slate-700 overflow-hidden relative transform rotate-y-[-10deg] flex flex-col items-center justify-center p-6">
+                  <PhoneFrame className="transform rotate-y-[-10deg]" screenClassName="bg-slate-800" contentClassName="flex flex-col items-center justify-center p-6" statusBar="light">
                     <div className="bg-white w-full rounded-3xl p-6 text-center h-full flex flex-col justify-center">
                       <h4 className="font-bold text-slate-900 mb-4">Verify your number</h4>
                       <p className="text-[10px] text-slate-500 mb-6 leading-relaxed">Waiting to automatically detect an SMS sent to +1 (889) 555-0094. <span className="text-brand-green font-bold">Wrong number?</span></p>
@@ -328,7 +329,7 @@ const SecurityPage = () => {
 
                       <button className="text-xs text-slate-400 font-bold">Didn't receive code?</button>
                     </div>
-                  </div>
+                  </PhoneFrame>
                 </ScrollReveal>
               </div>
             </div>
