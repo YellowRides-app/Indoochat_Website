@@ -19,7 +19,7 @@ const HeroSection = () => {
 
             {/* LEFT COLUMN: TEXT CONTENT */}
             <div className="flex flex-col items-center lg:items-start text-center lg:text-left order-2 lg:order-1">
-              <ScrollReveal direction="up" delay={0.1}>
+              <ScrollReveal immediate direction="up" delay={0.1}>
                 <h1 className="font-extrabold text-white text-3xl sm:text-4xl md:text-5xl leading-[1.15] tracking-tight max-w-2xl drop-shadow-sm">
                   Make your friend break all the language barrier with Indoochat Globally
                   {/* <div className="flex flex-wrap justify-center lg:justify-start items-center gap-3 mt-3">
@@ -50,7 +50,7 @@ const HeroSection = () => {
                 </h1>
               </ScrollReveal>
 
-              <ScrollReveal direction="up" delay={0.2} className="mt-8">
+              <ScrollReveal immediate direction="up" delay={0.2} className="mt-8">
                 <p className="max-w-xl text-slate-300 text-sm sm:text-base md:text-lg font-medium leading-relaxed mb-8">
                   Get Auto Translated Messages In 400+ Languages, Including All 22 Indian Languages, Get It On.
                 </p>
@@ -112,7 +112,7 @@ const HeroSection = () => {
 
             {/* RIGHT COLUMN: IMAGE CARD */}
             <div className="w-full relative order-1 lg:order-2">
-              <ScrollReveal direction="left" delay={0.15}>
+              <ScrollReveal immediate direction="left" delay={0.15}>
                 <div className="relative w-full aspect-[4/3] sm:aspect-[3/2] lg:aspect-[4/3] rounded-[2rem] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.5)] border-[8px] border-slate-800/80 bg-slate-800 transform rotate-[-1deg] hover:rotate-0 transition-transform duration-500">
                   <img
                     src="/bg.webp"
@@ -267,8 +267,7 @@ const HeroSection = () => {
               {/* Floating Badges */}
               <div className="absolute -left-12 sm:-left-32 lg:-left-48 top-20 z-20 flex flex-col gap-8 hidden sm:flex">
                 <motion.div
-                  initial={{ opacity: 0, x: -20 }}
-                  whileInView={{ opacity: 1, x: 0 }}
+                  initial={{ opacity: 1, x: 0 }}
                   transition={{ delay: 0.3 }}
                   className="bg-white rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.08)] p-3 pr-6 flex items-center gap-3 border border-slate-100"
                 >
@@ -282,8 +281,7 @@ const HeroSection = () => {
                 </motion.div>
 
                 <motion.div
-                  initial={{ opacity: 0, x: -20 }}
-                  whileInView={{ opacity: 1, x: 0 }}
+                  initial={{ opacity: 1, x: 0 }}
                   transition={{ delay: 0.4 }}
                   className="bg-white rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.08)] p-3 pr-6 flex items-center gap-3 border border-slate-100"
                 >
@@ -297,8 +295,7 @@ const HeroSection = () => {
                 </motion.div>
 
                 <motion.div
-                  initial={{ opacity: 0, x: -20 }}
-                  whileInView={{ opacity: 1, x: 0 }}
+                  initial={{ opacity: 1, x: 0 }}
                   transition={{ delay: 0.5 }}
                   className="bg-white rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.08)] p-3 pr-6 flex items-center gap-3 border border-slate-100"
                 >

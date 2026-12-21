@@ -142,8 +142,7 @@ const VideoCallsAnimatedSection = () => {
                   {/* Main Bubble (Hindi) */}
                   <motion.div 
                     className="absolute top-[45%] left-4 bg-white rounded-2xl rounded-bl-none px-4 py-3 shadow-xl max-w-[180px] z-20"
-                    initial={{ opacity: 0, scale: 0.8, y: 10 }}
-                    whileInView={{ opacity: 1, scale: 1, y: 0 }}
+                    initial={{ opacity: 1, scale: 1, y: 0 }}
                     viewport={{ once: true, margin: "-100px" }}
                     transition={{ delay: 0.5, type: "spring" }}
                   >
@@ -166,8 +165,7 @@ const VideoCallsAnimatedSection = () => {
                         {/* Translation Bubble for Man */}
                         <motion.div 
                           className="absolute bottom-2 left-2 right-2 bg-white rounded-[16px] rounded-bl-none px-3 py-2.5 shadow-xl"
-                          initial={{ opacity: 0, scale: 0.8, y: 10 }}
-                          whileInView={{ opacity: 1, scale: 1, y: 0 }}
+                          initial={{ opacity: 1, scale: 1, y: 0 }}
                           viewport={{ once: true, margin: "-100px" }}
                           transition={{ delay: 1.5, type: "spring" }}
                         >
@@ -186,8 +184,7 @@ const VideoCallsAnimatedSection = () => {
                         {/* Translation Bubble for Woman */}
                         <motion.div 
                           className="absolute bottom-2 left-2 right-2 bg-white rounded-[16px] rounded-br-none px-3 py-2.5 shadow-xl"
-                          initial={{ opacity: 0, scale: 0.8, y: 10 }}
-                          whileInView={{ opacity: 1, scale: 1, y: 0 }}
+                          initial={{ opacity: 1, scale: 1, y: 0 }}
                           viewport={{ once: true, margin: "-100px" }}
                           transition={{ delay: 2.5, type: "spring" }}
                         >

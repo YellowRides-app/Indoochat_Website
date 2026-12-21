@@ -38,8 +38,7 @@ const FeatureDetailPage = () => {
                 {/* Text Content */}
                 <div className="flex-1 w-full text-center lg:text-left">
                   <motion.h2 
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
+                    initial={{ opacity: 1, y: 0 }}
                     viewport={{ once: true, margin: "-100px" }}
                     className={`font-extrabold text-slate-900 leading-[1.1] mb-6 tracking-tight ${isHero ? 'text-[44px] md:text-[56px] lg:text-[72px]' : 'text-3xl md:text-4xl'}`}
                   >
@@ -47,8 +46,7 @@ const FeatureDetailPage = () => {
                   </motion.h2>
                   
                   <motion.p 
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
+                    initial={{ opacity: 1, y: 0 }}
                     viewport={{ once: true, margin: "-100px" }}
                     transition={{ delay: 0.1 }}
                     className="text-lg text-slate-600 leading-relaxed font-medium max-w-2xl mx-auto lg:mx-0 mb-8"
@@ -58,8 +56,7 @@ const FeatureDetailPage = () => {
 
                   {section.featuresList && (
                     <motion.div 
-                      initial={{ opacity: 0, y: 20 }}
-                      whileInView={{ opacity: 1, y: 0 }}
+                      initial={{ opacity: 1, y: 0 }}
                       viewport={{ once: true, margin: "-100px" }}
                       transition={{ delay: 0.2 }}
                       className="flex flex-col gap-3 mb-8 items-center lg:items-start"
@@ -77,8 +74,7 @@ const FeatureDetailPage = () => {
 
                   {section.buttonText && (
                     <motion.div
-                      initial={{ opacity: 0, y: 20 }}
-                      whileInView={{ opacity: 1, y: 0 }}
+                      initial={{ opacity: 1, y: 0 }}
                       viewport={{ once: true, margin: "-100px" }}
                       transition={{ delay: 0.3 }}
                     >

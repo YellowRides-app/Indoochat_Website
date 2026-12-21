@@ -8,17 +8,35 @@
     <link rel="preload" as="image" href="/bg.webp" type="image/webp" fetchpriority="high" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Inter:wght@400;500&display=swap" />
+    <link rel="preload" as="image" href="/logo.webp" type="image/webp" />
+    <!-- Fonts must not hold up the first paint: load them without blocking, fallback text shows meanwhile. -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Inter:wght@400;500&display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Inter:wght@400;500&display=swap" /></noscript>
+    <style>
+      /* Shown instantly while the app's JavaScript loads; React replaces it. */
+      body { margin: 0; }
+      #boot { min-height: 100vh; background: #0f172a; display: flex; align-items: center; justify-content: center; }
+      #boot img { height: 72px; width: auto; animation: boot-pulse 1.2s ease-in-out infinite; }
+      @keyframes boot-pulse { 50% { opacity: .55; } }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><div id="boot"><img src="/logo.webp" alt="IndooChat" width="159" height="72" /></div></div>
     <div id="google_translate_element" style="display:none;"></div>
     <script type="text/javascript">
       function googleTranslateElementInit() {
         new google.translate.TranslateElement({pageLanguage: 'en', includedLanguages: 'en,hi,bn,te,mr,ta,ur,gu,kn,ml,pa,es,fr,de,zh-CN,ar,ru,ja,ko', autoDisplay: false}, 'google_translate_element');
       }
     </script>
-    <script type="text/javascript" async src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script type="text/javascript">
+      // Google Translate is only needed when someone picks a language: fetch it after the page has loaded.
+      window.addEventListener('load', function () {
+        var s = document.createElement('script');
+        s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+        s.async = true;
+        document.body.appendChild(s);
+      });
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
