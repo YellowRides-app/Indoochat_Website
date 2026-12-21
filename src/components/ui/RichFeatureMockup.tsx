@@ -14,8 +14,7 @@ const RichFeatureMockup: React.FC<RichFeatureMockupProps> = ({ slug, visualType,
   if (visualType === 'single-phone') {
     return (
       <motion.div 
-        initial={{ opacity: 0, y: 50 }}
-        whileInView={{ opacity: 1, y: 0 }}
+        initial={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.8, ease: "easeOut" }}
       >
@@ -29,8 +28,7 @@ const RichFeatureMockup: React.FC<RichFeatureMockupProps> = ({ slug, visualType,
       <div className="relative w-full max-w-[500px] h-[550px] lg:h-[600px] flex items-center justify-center">
         {/* Back Phone */}
         <motion.div 
-          initial={{ opacity: 0, x: -50, rotate: -15, scale: 0.9 }}
-          whileInView={{ opacity: 1, x: -60, rotate: -8, scale: 0.9 }}
+          initial={{ opacity: 1, x: -60, rotate: -8, scale: 0.9 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.8, ease: "easeOut" }}
           className="absolute z-0"
@@ -40,8 +38,7 @@ const RichFeatureMockup: React.FC<RichFeatureMockupProps> = ({ slug, visualType,
 
         {/* Front Phone */}
         <motion.div 
-          initial={{ opacity: 0, x: 50, rotate: 15 }}
-          whileInView={{ opacity: 1, x: 40, rotate: 5 }}
+          initial={{ opacity: 1, x: 40, rotate: 5 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
           className="absolute z-10"
@@ -57,8 +54,7 @@ const RichFeatureMockup: React.FC<RichFeatureMockupProps> = ({ slug, visualType,
       <div className="relative w-full max-w-[600px] h-[450px] flex items-center justify-center mt-12 lg:mt-0">
         {/* Laptop */}
         <motion.div 
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
+          initial={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.8, ease: "easeOut" }}
           className="relative z-0 w-[500px] h-[300px] bg-slate-800 rounded-t-2xl rounded-b-md border-[12px] border-slate-900 shadow-2xl flex flex-col"
@@ -86,8 +82,7 @@ const RichFeatureMockup: React.FC<RichFeatureMockupProps> = ({ slug, visualType,
 
         {/* Phone Overlapping */}
         <motion.div 
-          initial={{ opacity: 0, x: 50, y: 50 }}
-          whileInView={{ opacity: 1, x: 120, y: 30 }}
+          initial={{ opacity: 1, x: 120, y: 30 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.8, ease: "easeOut", delay: 0.3 }}
           className="absolute z-10 scale-[0.6] origin-bottom-right"
