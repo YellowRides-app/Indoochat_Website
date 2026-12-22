@@ -33,6 +33,7 @@ const WhatsNewPage = lazy(() => import('./pages/WhatsNewPage'));
 const PartnersPage = lazy(() => import('./pages/PartnersPage'));
 const PressPage = lazy(() => import('./pages/PressPage'));
 const CookiePolicyPage = lazy(() => import('./pages/CookiePolicyPage'));
+const JoinCallPage = lazy(() => import('./pages/JoinCallPage'));
 
 // Scroll Helper
 function ScrollToTop() {
@@ -101,6 +102,7 @@ function App() {
               <Route path="/partners" element={<PartnersPage />} />
               <Route path="/press" element={<PressPage />} />
               <Route path="/cookie-policy" element={<CookiePolicyPage />} />
+              <Route path="/call/:code" element={<JoinCallPage />} />
             </Routes>
             </Suspense>
           </main>
