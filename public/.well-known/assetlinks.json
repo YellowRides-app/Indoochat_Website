@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.jaishreeraminternationalpvtltd.indoochat.indoochat",
+      "sha256_cert_fingerprints": [
+        "19:13:CD:E3:D4:7A:56:7D:7C:05:C1:3C:66:52:1E:52:52:EE:89:39:4D:D5:A5:28:A5:5C:AA:2F:D4:44:0E:35",
+        "32:16:0E:44:43:E5:7D:04:83:19:69:FA:69:D5:9D:CB:2A:90:6B:73:85:D6:F2:10:50:3B:69:2C:FB:86:FC:AD",
+        "73:13:95:AC:A7:9A:92:A1:DE:1E:3D:E3:30:EE:74:83:9F:AB:2B:CF:C6:B6:2B:42:0E:67:3E:EB:F4:4E:D3:B5"
+      ]
+    }
+  }
+]

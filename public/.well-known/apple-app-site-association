@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["93VFVXX2DH.com.jaishreeraminternationalpvtltd.indoochat.indoochat"],
+        "components": [{ "/": "/call/*", "comment": "Call links" }]
+      }
+    ]
+  }
+}
