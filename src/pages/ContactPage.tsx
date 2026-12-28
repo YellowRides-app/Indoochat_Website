@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import ScrollReveal from '../components/ui/ScrollReveal';
-import { Mail, MapPin, Building } from 'lucide-react';
+import { Mail, MapPin, Building, Phone } from 'lucide-react';
 
 const CONTACT_EMAIL = 'Indoochat@gmail.com';
 
@@ -59,6 +59,7 @@ const ContactPage = () => {
                 { icon: <MapPin className="text-brand-red" />, label: 'Headquarters', val: 'Tower B, 3rd Floor, Unitech CyberPark, Sector 39, Gurugram, Haryana - 122003' },
 
                 { icon: <Mail className="text-brand-blue" />, label: 'Email Support', val: CONTACT_EMAIL },
+                { icon: <Phone className="text-brand-green" />, label: 'Call Us (Support)', val: '+91 9582210289' },
               ].map((item, i) => (
                 <ScrollReveal key={i} direction="left" delay={0.2 + i * 0.05}>
                   <div className="flex gap-4 items-start">

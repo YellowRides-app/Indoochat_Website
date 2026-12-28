@@ -134,7 +134,7 @@ const HeroSection = () => {
       </section>
 
       {/* ================= SECOND HERO SECTION ================= */}
-      <section className="relative bg-white pt-20 pb-16 lg:pt-28 lg:pb-24 overflow-hidden min-h-screen flex items-center">
+      <section className="relative bg-white pt-14 pb-16 lg:pt-20 lg:pb-24 overflow-hidden min-h-screen flex items-center">
 
         {/* Background glows */}
         <div
@@ -158,21 +158,53 @@ const HeroSection = () => {
             {/* LEFT CONTENT */}
             <div className="flex-1 text-center lg:text-left">
 
-              <ScrollReveal direction="up" delay={0}>
-                <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3 mb-6">
-                  <div className="inline-flex items-center gap-2 bg-blue-50 border border-blue-200 rounded-full px-4 py-2">
-                    <motion.div
-                      className="w-2 h-2 rounded-full bg-blue-600"
-                      animate={{ opacity: [1, 0.3, 1], scale: [1, 1.4, 1] }}
-                      transition={{ duration: 2, repeat: Infinity }}
-                    />
-                    <span className="text-xs font-semibold text-blue-600 tracking-wide">
-                      World's most multilingual chat app
-                    </span>
+              <div className="w-fit mx-auto lg:mx-0">
+                <ScrollReveal direction="up" delay={0}>
+                  <div className="flex items-start justify-center gap-10 sm:gap-20 mb-8">
+                    <a
+                      href={PLAY_STORE_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex flex-col items-center text-center w-36 sm:w-40 group cursor-pointer"
+                    >
+                      <img
+                        src="/indoochat-app-logo.png"
+                        alt="IndooChat Logo"
+                        className="w-16 h-16 sm:w-20 sm:h-20 object-contain drop-shadow-md group-hover:scale-105 transition-transform duration-200"
+                      />
+                      <span className="mt-2.5 text-sm sm:text-base font-bold text-slate-800 whitespace-nowrap notranslate">
+                        IndooChat
+                      </span>
+                    </a>
+                    <div className="flex flex-col items-center text-center w-36 sm:w-40">
+                      <img
+                        src="/indoochat-business-logo.png"
+                        alt="IndooChat Business Logo"
+                        className="w-16 h-16 sm:w-20 sm:h-20 object-contain drop-shadow-md"
+                      />
+                      <span className="mt-2.5 text-sm sm:text-base font-bold text-slate-800 whitespace-nowrap notranslate">
+                        IndooChat Business
+                      </span>
+                    </div>
                   </div>
-                  <LanguageSelector variant="light" />
-                </div>
-              </ScrollReveal>
+                </ScrollReveal>
+
+                <ScrollReveal direction="up" delay={0.05}>
+                  <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3 mb-6">
+                    <div className="inline-flex items-center gap-2 bg-blue-50 border border-blue-200 rounded-full px-4 py-2">
+                      <motion.div
+                        className="w-2 h-2 rounded-full bg-blue-600"
+                        animate={{ opacity: [1, 0.3, 1], scale: [1, 1.4, 1] }}
+                        transition={{ duration: 2, repeat: Infinity }}
+                      />
+                      <span className="text-xs font-semibold text-blue-600 tracking-wide">
+                        World's most multilingual chat app
+                      </span>
+                    </div>
+                    <LanguageSelector variant="light" />
+                  </div>
+                </ScrollReveal>
+              </div>
 
               <ScrollReveal direction="up" delay={0.1}>
                 <h1
