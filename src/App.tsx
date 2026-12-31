@@ -26,6 +26,8 @@ const PrivacyPolicyPage = lazy(() => import('./pages/PrivacyPolicyPage'));
 const PrivacyFeaturesPage = lazy(() => import('./pages/PrivacyFeaturesPage'));
 const DeleteAccountPage = lazy(() => import('./pages/DeleteAccountPage'));
 const TermsPage = lazy(() => import('./pages/TermsPage'));
+const RefundPolicyPage = lazy(() => import('./pages/RefundPolicyPage'));
+const PricingPage = lazy(() => import('./pages/PricingPage'));
 const CareersPage = lazy(() => import('./pages/CareersPage'));
 const BlogPage = lazy(() => import('./pages/BlogPage'));
 const RoadmapPage = lazy(() => import('./pages/RoadmapPage'));
@@ -95,6 +97,8 @@ function App() {
               <Route path="/privacy-features" element={<PrivacyFeaturesPage />} />
               <Route path="/delete-account" element={<DeleteAccountPage />} />
               <Route path="/terms" element={<TermsPage />} />
+              <Route path="/refund-policy" element={<RefundPolicyPage />} />
+              <Route path="/pricing" element={<PricingPage />} />
               <Route path="/careers" element={<CareersPage />} />
               <Route path="/blog" element={<BlogPage />} />
               <Route path="/roadmap" element={<RoadmapPage />} />

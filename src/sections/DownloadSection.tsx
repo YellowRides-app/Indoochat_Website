@@ -35,7 +35,7 @@ const DownloadSection = () => {
           </h2>
 
           <p className="text-xl text-white/80 mb-12 max-w-2xl">
-            Free forever. No ads. No data selling. Just chat.
+            Free chats and calls. No ads. No data selling. Just chat.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center w-full max-w-md mx-auto mb-8">
