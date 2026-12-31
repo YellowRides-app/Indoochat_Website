@@ -41,6 +41,7 @@ const Footer = () => {
               <li><Link to="/#download" className="text-gray-400 hover:text-white transition-colors text-sm">Download Android</Link></li>
               <li><Link to="/#download" className="text-gray-400 hover:text-white transition-colors text-sm">Download iOS</Link></li>
               <li><Link to="/#download" className="text-gray-400 hover:text-white transition-colors text-sm">Web App</Link></li>
+              <li><Link to="/pricing" className="inline-block pointer-coarse:py-3 text-gray-400 hover:text-white transition-colors text-sm">Pricing</Link></li>
               <li><Link to="/whats-new" className="text-gray-400 hover:text-white transition-colors text-sm">What's New</Link></li>
               <li><Link to="/roadmap" className="text-gray-400 hover:text-white transition-colors text-sm">Roadmap</Link></li>
             </ul>
@@ -66,6 +67,7 @@ const Footer = () => {
             <ul className="space-y-3">
               <li><Link to="/privacy" className="text-gray-400 hover:text-white transition-colors text-sm">Privacy Policy</Link></li>
               <li><Link to="/terms" className="text-gray-400 hover:text-white transition-colors text-sm">Terms of Service</Link></li>
+              <li><Link to="/refund-policy" className="inline-block pointer-coarse:py-3 text-gray-400 hover:text-white transition-colors text-sm">Refund &amp; Cancellation</Link></li>
               <li><Link to="/cookie-policy" className="text-gray-400 hover:text-white transition-colors text-sm">Cookie Policy</Link></li>
               <li><Link to="/#security" className="text-gray-400 hover:text-white transition-colors text-sm">Security</Link></li>
               <li><Link to="/privacy" className="text-gray-400 hover:text-white transition-colors text-sm">GDPR</Link></li>

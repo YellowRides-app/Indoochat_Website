@@ -326,7 +326,7 @@ const HeroSection = () => {
                   </div>
                   <div>
                     <p className="text-sm font-bold text-green-600">HD Video Calls</p>
-                    <p className="text-xs text-slate-500 font-medium">Free forever</p>
+                    <p className="text-xs text-slate-500 font-medium">Free for everyone</p>
                   </div>
                 </motion.div>
 

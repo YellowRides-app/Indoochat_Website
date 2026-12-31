@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import ScrollReveal from '../components/ui/ScrollReveal';
-import { FileText, UserCheck, ShieldAlert, Activity, XCircle, ArrowLeft, Mail } from 'lucide-react';
+import { FileText, UserCheck, ShieldAlert, Activity, XCircle, ArrowLeft, Mail, CreditCard } from 'lucide-react';
 
 const TermsPage = () => {
   return (
@@ -25,7 +25,7 @@ const TermsPage = () => {
               Terms of Service
             </h1>
             <p className="text-xl text-blue-100 max-w-2xl leading-relaxed font-medium">
-              These terms outline the rules and regulations for using Indoochat. By using our platform, you agree to these terms. Last updated: October 2023.
+              These terms outline the rules and regulations for using Indoochat. By using our platform, you agree to these terms. Last updated: 31 December 2026.
             </p>
           </ScrollReveal>
         </div>
@@ -45,6 +45,7 @@ const TermsPage = () => {
                   <li><a href="#acceptable-use" className="hover:text-brand-blue transition-colors flex items-center gap-2"><ShieldAlert size={16} /> Acceptable Use</a></li>
                   <li><a href="#service-quality" className="hover:text-brand-blue transition-colors flex items-center gap-2"><Activity size={16} /> Service Quality</a></li>
                   <li><a href="#termination" className="hover:text-brand-blue transition-colors flex items-center gap-2"><XCircle size={16} /> Termination</a></li>
+                  <li><a href="#plans" className="hover:text-brand-blue transition-colors flex items-center gap-2"><CreditCard size={16} /> Paid Plan & Refunds</a></li>
                 </ul>
               </div>
             </div>
@@ -132,6 +133,21 @@ const TermsPage = () => {
                     <p>
                       We reserve the right to suspend or block access to accounts that violate these terms or trigger automated spam detection.
                       Users have the right to appeal suspension and request full account data deletion.
+                    </p>
+                  </div>
+
+                  {/* Section 5 */}
+                  <div id="plans" className="mb-16 scroll-mt-32">
+                    <div className="flex items-center gap-4 mb-6">
+                      <div className="w-12 h-12 bg-blue-50 text-brand-blue rounded-xl flex items-center justify-center flex-shrink-0">
+                        <CreditCard size={24} />
+                      </div>
+                      <h2 className="text-2xl font-bold text-slate-900 m-0">5. Paid Plan & Refunds</h2>
+                    </div>
+                    <p>
+                      Chats and calls are free. Translation is free for a short trial and then needs the Translation Plan. See
+                      our <Link to="/pricing" className="text-brand-blue font-bold underline">pricing</Link>. You can get a full refund
+                      within 7 days of paying: read the <Link to="/refund-policy" className="text-brand-blue font-bold underline">Refund & Cancellation Policy</Link>.
                     </p>
                   </div>
 

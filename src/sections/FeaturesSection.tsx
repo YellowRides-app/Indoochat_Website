@@ -19,7 +19,7 @@ const FeaturesSection = () => {
       iconBgColor: 'bg-brand-green',
       title: "HD Voice & Video Calls",
       description: <>Crystal-clear calls powered by WebRTC technology. Free calling to any <span className="notranslate">Indoochat</span> user worldwide.</>,
-      tag: "Free Forever",
+      tag: "Free",
       slug: "voice-video-calls"
     },
     {
