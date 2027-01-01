@@ -9,8 +9,8 @@ const sections = [
     icon: CalendarCheck,
     title: '1. Full Refund Within 7 Days',
     body: [
-      'You can ask for a refund within 7 days of paying for the Translation Plan. You get the full amount back, and you do not have to give a reason.',
-      'When the refund is made, the plan ends. Chats and calls keep working, because they are free.',
+      'You can ask for a refund within 7 days of paying for a Translation Recharge. You get the full amount back, and you do not have to give a reason.',
+      'When the refund is made, the characters of that recharge are removed. Chats and calls keep working, because they are free.',
     ],
   },
   {
@@ -32,22 +32,22 @@ const sections = [
     icon: Banknote,
     title: '4. Failed or Double Payments',
     body: [
-      'If money was deducted but your plan did not start, or you were charged twice for the same plan, write to us at any time. The 7-day limit does not apply, and we return the full amount.',
+      'If money was deducted but your characters were not added, or you were charged twice for the same recharge, write to us at any time. The 7-day limit does not apply, and we return the full amount.',
     ],
   },
   {
     icon: Ban,
-    title: '5. Cancelling Your Plan',
+    title: '5. Turning Off Auto Recharge',
     body: [
-      'A plan bought in the Android app is one payment for 30 days. It does not renew by itself, so there is nothing to cancel.',
-      'If you turned on autopay on IndooChat Web, you can cancel it at any time on the plan screen. No more payments are taken, and your plan stays active until the days you paid for are over.',
+      'On Android and the web in India, a recharge also turns on Auto Recharge, which pays for the next recharge when 5,000 characters are left. You are told at least 24 hours before the money is taken.',
+      'You can turn Auto Recharge off at any time on the Translation Recharge screen or in your UPI app. No new recharge starts by itself after that, and your characters stay. The 7-day refund applies to automatic recharges too.',
     ],
   },
   {
     icon: RotateCcw,
     title: '6. After 7 Days',
     body: [
-      'After 7 days, a payment for a plan that worked is not refunded. You can keep using the plan until its 30 days are over.',
+      'After 7 days, a recharge that worked is not refunded. Its characters have no end date, so you can keep using them until they run out.',
     ],
   },
 ];
@@ -63,7 +63,7 @@ const RefundPolicyPage = () => (
           Refund &amp; Cancellation Policy
         </h1>
         <p className="text-lg md:text-xl text-white max-w-2xl leading-relaxed font-medium">
-          For the <span className="notranslate">IndooChat</span> Translation Plan. Not happy with it? Ask within 7 days and get your money back. Last updated: 31 December 2026.
+          For the <span className="notranslate">IndooChat</span> Translation Recharge. Not happy with it? Ask within 7 days and get your money back. Last updated: 1 January 2027.
         </p>
       </div>
     </section>
